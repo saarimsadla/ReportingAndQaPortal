@@ -1,0 +1,653 @@
+-- SET FOREIGN_KEY_CHECKS = 0;
+
+DROP TABLE IF EXISTS `ytb_gui_client`;
+CREATE TABLE `ytb_gui_client` (
+  `custid` int NOT NULL AUTO_INCREMENT,
+  `create_date` timestamp DEFAULT CURRENT_TIMESTAMP,
+  `last_update` timestamp DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  `name` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `email` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `city` varchar(30) CHARACTER SET utf8mb4 NOT NULL,
+  `state` char(2) CHARACTER SET utf8mb4 NOT NULL,
+  `zip` varchar(10) CHARACTER SET utf8mb4 NOT NULL,
+  `phone` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `alt_phone` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `h_yearconstruct` int NOT NULL DEFAULT '0',
+  `h_floors` int NOT NULL DEFAULT '0',
+  `h_foundation` varchar(20) CHARACTER SET utf8mb4 NOT NULL,
+  `h_footage` int NOT NULL DEFAULT '0',
+  `h_occupants` int NOT NULL DEFAULT '0',
+  `h_solarloc` varchar(20) CHARACTER SET utf8mb4 NOT NULL,
+  `h_ceiling` varchar(20) CHARACTER SET utf8mb4 NOT NULL,
+  `h_atticinsul` varchar(20) CHARACTER SET utf8mb4 NOT NULL,
+  `w_outside` varchar(20) CHARACTER SET utf8mb4 NOT NULL,
+  `w_wallinsul` varchar(20) CHARACTER SET utf8mb4 NOT NULL,
+  `w_width` int NOT NULL DEFAULT '0',
+  `w_length` int NOT NULL DEFAULT '0',
+  `d_panes` varchar(20) CHARACTER SET utf8mb4 NOT NULL,
+  `d_covers` varchar(20) CHARACTER SET utf8mb4 NOT NULL,
+  `d_wallpercent` int NOT NULL DEFAULT '0',
+  `d_drafts` varchar(15) CHARACTER SET utf8mb4 NOT NULL,
+  `r_shading` varchar(20) CHARACTER SET utf8mb4 NOT NULL,
+  `r_direction` varchar(20) CHARACTER SET utf8mb4 NOT NULL,
+  `r_pitch` varchar(20) CHARACTER SET utf8mb4 NOT NULL,
+  `r_type` varchar(20) CHARACTER SET utf8mb4 NOT NULL,
+  `r_yearinstall` int NOT NULL DEFAULT '0',
+  `address` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `address2` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `longitude` double NOT NULL DEFAULT '-99',
+  `latitude` double NOT NULL DEFAULT '-99',
+  `bedrooms` int NOT NULL DEFAULT '0',
+  `bathrooms` int NOT NULL DEFAULT '0',
+  `h_floorinsul` varchar(20) CHARACTER SET utf8mb4 NOT NULL,
+  `account_id` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `account_qual` varchar(250) CHARACTER SET utf8mb4 NOT NULL,
+  `account_desc` varchar(30) CHARACTER SET utf8mb4 NOT NULL,
+  `loginid` int NOT NULL DEFAULT '0',
+  `util_e` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `util_g` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `util_w_primary` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `util_w_secondary` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `white_label_id` int NOT NULL DEFAULT '0',
+  `opco_id` int NOT NULL DEFAULT '0',
+  `prop_type` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `on_floor` int NOT NULL DEFAULT '1',
+  `util_p` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `schedule_e` varchar(45) CHARACTER SET utf8mb4 DEFAULT NULL,
+  `schedule_g` varchar(45) CHARACTER SET utf8mb4 DEFAULT NULL,
+  `schedule_p` varchar(45) CHARACTER SET utf8mb4 DEFAULT NULL,
+  `key_hash` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `mailing_address` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `mailing_address2` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `mailing_city` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `mailing_state` varchar(2) CHARACTER SET utf8mb4 NOT NULL,
+  `mailing_zip` varchar(10) CHARACTER SET utf8mb4 NOT NULL,
+  `hidden` int NOT NULL DEFAULT '0',
+  `estimated_home_value` int NOT NULL DEFAULT '0',
+  `length_residence` varchar(2) CHARACTER SET utf8mb4 NOT NULL,
+  `education_level_model` varchar(2) CHARACTER SET utf8mb4 NOT NULL,
+  `occupation_model` varchar(2) CHARACTER SET utf8mb4 NOT NULL,
+  `combined_homeownership` varchar(2) CHARACTER SET utf8mb4 NOT NULL,
+  `household_income_amt` varchar(20) CHARACTER SET utf8mb4 NOT NULL,
+  `household_income_code` varchar(20) CHARACTER SET utf8mb4 NOT NULL,
+  `mosaic_global` varchar(1) CHARACTER SET utf8mb4 NOT NULL,
+  `mosaic_type` varchar(3) CHARACTER SET utf8mb4 NOT NULL,
+  `green_aware` varchar(1) CHARACTER SET utf8mb4 NOT NULL,
+  `health_con_flag` varchar(1) CHARACTER SET utf8mb4 NOT NULL,
+  `mortgage_amt` varchar(10) CHARACTER SET utf8mb4 NOT NULL,
+  `buy_online` varchar(1) CHARACTER SET utf8mb4 NOT NULL,
+  `doityourselfer` varchar(1) CHARACTER SET utf8mb4 NOT NULL,
+  `environment_donor` varchar(1) CHARACTER SET utf8mb4 NOT NULL,
+  `investor` varchar(1) CHARACTER SET utf8mb4 NOT NULL,
+  `account_id_owh` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `address_owh` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `address2_owh` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `company_name` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `premise_id` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `premise_id_owh` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `county` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `country` varchar(55) CHARACTER SET utf8mb4 NOT NULL,
+  `mailing_country` varchar(55) CHARACTER SET utf8mb4 NOT NULL,
+  PRIMARY KEY (`custid`),
+  KEY `loginid` (`loginid`),
+  KEY `address_owh` (`address_owh`),
+  KEY `premise_id_owh` (`premise_id_owh`),
+  KEY `opco_id` (`opco_id`),
+  KEY `account_id_owh` (`account_id_owh`)
+);
+
+DROP TABLE IF EXISTS `ytb_fuel_price`;
+CREATE TABLE `ytb_fuel_price` (
+  `rowid` int NOT NULL AUTO_INCREMENT,
+  `schedule` varchar(50) CHARACTER SET utf8mb4 DEFAULT NULL,
+  `type` varchar(90) CHARACTER SET utf8mb4 DEFAULT NULL,
+  `bucket` int DEFAULT '0',
+  `bc_factor` double NOT NULL DEFAULT '0',
+  `tier` int DEFAULT NULL,
+  `factor` double DEFAULT NULL,
+  `price` double DEFAULT NULL,
+  `min_charge` double NOT NULL DEFAULT '0',
+  `meter_charge` double NOT NULL DEFAULT '0',
+  `growthRate` double NOT NULL DEFAULT '0.02',
+  `key1` varchar(300) CHARACTER SET utf8mb4 DEFAULT NULL,
+  `date` date NOT NULL DEFAULT '2013-06-25',
+  `utility_id` varchar(45) CHARACTER SET utf8mb4 DEFAULT NULL,
+  `start_date` DATE NOT NULL,
+  `end_date` DATE NOT NULL,
+  `base_usage_cost` double NOT NULL DEFAULT '0',
+  `distribution_charge_per_usage_unit` double NOT NULL DEFAULT '0',
+  `transmission_charge_per_usage_unit` double NOT NULL DEFAULT '0',
+  `rate_rider_per_30d` double NOT NULL DEFAULT '0',
+  `rate_rider_per_usage_unit` double NOT NULL DEFAULT '0',
+  `debt_retirement_charge` double NOT NULL DEFAULT '0',
+  `sales_tax_percent` double NOT NULL DEFAULT '0',
+  `regulatory_charge_per_usage_unit` double NOT NULL DEFAULT '0',
+  `regulatory_charge_per_30d` double NOT NULL DEFAULT '0',
+  `rebate_percent` int NOT NULL DEFAULT '0',
+  `min_threshold` double NOT NULL DEFAULT '0',
+  `variable_supply` tinyint NOT NULL DEFAULT '0',
+  `state` char(2) CHARACTER SET utf8mb4 NOT NULL,
+  `opco_id` int NOT NULL DEFAULT '0',
+  PRIMARY KEY (`rowid`),
+  KEY `idx_utility_id` (`utility_id`),
+  KEY `idx_schedule` (`schedule`),
+  KEY `idx_type` (`type`)
+);
+
+DROP TABLE IF EXISTS `vendors_plans_units`;
+CREATE TABLE `vendors_plans_units` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `vendor` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `fuel_type` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `plan` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `custid` int NOT NULL,
+  `white_label_id` int NOT NULL DEFAULT '0',
+  `account_id` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `pin` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `key_hash` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `care_ind` varchar(5) CHARACTER SET utf8mb4 NOT NULL,
+  `medical_ind` varchar(5) CHARACTER SET utf8mb4 NOT NULL,
+  `claimed` tinyint NOT NULL DEFAULT '0',
+  `date_claimed` int NOT NULL,
+  `sa_id` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `sa_id_owh` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `account_id_owh` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `meter_id` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `meter_id_owh` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `status` varchar(63) CHARACTER SET utf8mb4 NOT NULL,
+  `start_date` int NOT NULL DEFAULT '0',
+  `end_date` int NOT NULL DEFAULT '0',
+  `meter_size` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `ami_status` tinyint NOT NULL DEFAULT '0',
+  `vpu_uuid` varchar(36) CHARACTER SET utf8mb4 NOT NULL,
+  `display_meter_id` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `display_meter_id_owh` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `meter_type` varchar(255) CHARACTER SET utf8mb4 DEFAULT NULL,
+  `amp_flag` tinyint DEFAULT NULL,
+  `meter_read_freq` int DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  KEY `custid` (`custid`),
+  KEY `index_account_id_owh` (`account_id_owh`),
+  KEY `mkey` (`white_label_id`,`status`,`fuel_type`,`meter_id_owh`),
+  KEY `meter_id_owh_idx` (`meter_id_owh`)
+);
+
+DROP TABLE IF EXISTS `timeline_items`;
+CREATE TABLE `timeline_items` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `created` int NOT NULL DEFAULT '0',
+  `modified` int NOT NULL DEFAULT '0',
+  `created_by` int DEFAULT '-1',
+  `ccr_loginid` int unsigned NOT NULL DEFAULT '0',
+  `itemid` int NOT NULL,
+  `itemtype` varchar(127) CHARACTER SET utf8mb4 NOT NULL,
+  `body_own` mediumtext CHARACTER SET utf8mb4 NOT NULL,
+  `timeline_trigger_id` int NOT NULL DEFAULT '0',
+  `body_others` mediumtext CHARACTER SET utf8mb4 NOT NULL,
+  `starred` int NOT NULL DEFAULT '0',
+  `client_reference_id` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  PRIMARY KEY (`id`),
+  KEY `created_by` (`created_by`),
+  KEY `trigerIdIndex` (`timeline_trigger_id`),
+  KEY `createdIndex` (`created`)
+);
+
+DROP TABLE IF EXISTS `sqft`;
+CREATE TABLE `sqft` (
+  `custid` int NOT NULL,
+  `white_label_id` int NOT NULL DEFAULT '0',
+  `user_sqft` int DEFAULT NULL,
+  `client_sqft` int DEFAULT NULL,
+  `purchased_sqft` int DEFAULT NULL,
+  `imputed_sqft` int DEFAULT NULL,
+  PRIMARY KEY (`custid`)
+);
+
+
+
+DROP TABLE IF EXISTS `segment_flags`;
+CREATE TABLE `segment_flags` (
+  `rowid` bigint NOT NULL AUTO_INCREMENT,
+  `custid` int NOT NULL,
+  `white_label_id` int NOT NULL DEFAULT '0',
+  `segment` varchar(50) CHARACTER SET utf8mb4 NOT NULL,
+  `has_segment` tinyint NOT NULL DEFAULT '1',
+  `source` varchar(25) CHARACTER SET utf8mb4 NOT NULL,
+  `date_entered` int NOT NULL DEFAULT '0',
+  PRIMARY KEY (`rowid`),
+  UNIQUE KEY `white_label_id` (`white_label_id`,`custid`,`segment`,`source`)
+);
+
+DROP TABLE IF EXISTS `sftp_data_log`;
+CREATE TABLE `sftp_data_log` (
+  `white_label_id` int NOT NULL,
+  `date` int NOT NULL,
+  `date_uploaded` int NOT NULL,
+  `type` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `file_name` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `size` bigint unsigned NOT NULL,
+  PRIMARY KEY (`file_name`,`date_uploaded`),
+  KEY `date_idx` (`date`),
+  KEY `date_uploaded_idx` (`date_uploaded`),
+  KEY `type_idx` (`type`),
+  KEY `white_label_id_idx` (`white_label_id`)
+);
+
+DROP TABLE IF EXISTS `points`;
+CREATE TABLE `points` (
+  `rowid` int NOT NULL AUTO_INCREMENT,
+  `points` int NOT NULL DEFAULT '0',
+  `created_date` int NOT NULL,
+  `point_trigger_id` int NOT NULL DEFAULT '0',
+  `loginid` int NOT NULL,
+  `description` varchar(511) CHARACTER SET utf8mb4 NOT NULL,
+  `redeemed_or_transferred` tinyint NOT NULL DEFAULT '0',
+  `redeem_trans_amt` int NOT NULL DEFAULT '0',
+  `transferred_to_rowid` int NOT NULL DEFAULT '0',
+  `redeem_rowid` int NOT NULL DEFAULT '0',
+  `transferred_from_rowid` int NOT NULL DEFAULT '0',
+  `client_reference_id` varchar(191) CHARACTER SET utf8mb4 NOT NULL,
+  PRIMARY KEY (`rowid`),
+  KEY `loginid` (`loginid`),
+  KEY `point_trigger_id` (`point_trigger_id`)
+);
+
+DROP TABLE IF EXISTS `points_redeemed_or_transferred`;
+CREATE TABLE `points_redeemed_or_transferred` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `loginid` int DEFAULT NULL,
+  `custid` int DEFAULT NULL,
+  `redeemed` int DEFAULT NULL,
+  `transferred` int DEFAULT NULL,
+  `points` int DEFAULT NULL,
+  `dollars` decimal(5,2) DEFAULT NULL,
+  `last_modified` int NOT NULL,
+  PRIMARY KEY (`id`),
+  KEY `idx_loginid` (`loginid`)
+);
+
+DROP TABLE IF EXISTS `points_expired`;
+CREATE TABLE `points_expired` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `loginid` int DEFAULT NULL,
+  `expired` int DEFAULT NULL,
+  `points` int DEFAULT NULL,
+  `last_modified` int DEFAULT NULL,
+  `reward_program` varchar(100) CHARACTER SET utf8mb4 DEFAULT NULL,
+  `description` varchar(250) CHARACTER SET utf8mb4 DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  KEY `loginid` (`loginid`)
+);
+
+DROP TABLE IF EXISTS `opwr_waves`;
+CREATE TABLE `opwr_waves` (
+  `custid` int NOT NULL,
+  `wave` char(50) CHARACTER SET utf8mb4 DEFAULT NULL,
+  `recipient_status` char(15) CHARACTER SET utf8mb4 DEFAULT NULL,
+  PRIMARY KEY (`custid`)
+);
+
+DROP TABLE IF EXISTS `logins_buildings_units`;
+CREATE TABLE `logins_buildings_units` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `building_id` int NOT NULL DEFAULT '0',
+  `custid` int NOT NULL DEFAULT '0',
+  `loginid` int NOT NULL DEFAULT '0',
+  `unit_type` varchar(127) CHARACTER SET utf8mb4,
+  `unit_status` varchar(63) CHARACTER SET utf8mb4 default NULL,
+  `unit_industry` varchar(100) CHARACTER SET utf8mb4,
+  `active` tinyint NOT NULL DEFAULT '1',
+  `created_at` timestamp NULL DEFAULT CURRENT_TIMESTAMP,
+  `updated_at` timestamp NULL DEFAULT NULL,
+  `ownership` varchar(1) CHARACTER SET utf8mb4 DEFAULT NULL,
+  PRIMARY KEY (`id`),
+  KEY `building_id` (`building_id`),
+  KEY `custid` (`custid`),
+  KEY `loginid` (`loginid`)
+);
+
+
+
+DROP TABLE IF EXISTS `login`;
+CREATE TABLE `login` (
+  `loginid` int unsigned NOT NULL AUTO_INCREMENT,
+  `username` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `password` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `email` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `actcode` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `disabled` tinyint NOT NULL DEFAULT '0',
+  `activated` tinyint NOT NULL DEFAULT '0',
+  `signup_date` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  `last_login` int NOT NULL DEFAULT '0',
+  `segment` tinyint NOT NULL DEFAULT '0',
+  `user_type` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `white_label_id` int NOT NULL DEFAULT '0',
+  `first_name` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `last_name` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `key_hash` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `person_id` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  PRIMARY KEY (`loginid`),
+  KEY `whitelabel_id` (`white_label_id`),
+  KEY `email` (`email`(191)),
+  KEY `ix_login_username_white_label_id` (`username`(191),`white_label_id`),
+  KEY `ix_login_person_id_white_label_id` (`person_id`(191),`white_label_id`),
+  KEY `ix_login_signup_date` (`signup_date`)
+);
+
+-- ALTER TABLE login MODIFY password VARCHAR(255);
+
+DROP TABLE IF EXISTS `hurs_runned_reports`;
+CREATE TABLE `hurs_runned_reports` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `comparables_id` int NOT NULL DEFAULT '0',
+  `report_page_id` int NOT NULL DEFAULT '0',
+  `campaign_id` int NOT NULL,
+  `runtime` int NOT NULL,
+  `filename` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `orig_runned_id` int NOT NULL DEFAULT '0',
+  `whitelabel_id` int NOT NULL DEFAULT '0',
+  `plan_steps` tinyint NOT NULL DEFAULT '3',
+  `plan_savings_threshold` decimal(8,2) NOT NULL DEFAULT '1000.00',
+  `report_start_date` int NOT NULL DEFAULT '0',
+  `report_end_date` int NOT NULL DEFAULT '0',
+  `elec_usage_minimum` int NOT NULL,
+  `therm_usage_minimum` int NOT NULL,
+  `fuel_type` varchar(10) CHARACTER SET utf8mb4 NOT NULL,
+  `report_type` varchar(63) CHARACTER SET utf8mb4 NOT NULL,
+  `sent` tinyint NOT NULL DEFAULT '0',
+  `current` tinyint NOT NULL DEFAULT '0',
+  PRIMARY KEY (`id`)
+);
+
+DROP TABLE IF EXISTS `hurs_runned_controls`;
+CREATE TABLE `hurs_runned_controls` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `hurs_report_results_id` int NOT NULL,
+  `cohort_id` int NOT NULL,
+  `hurs_runned_report_id` int NOT NULL,
+  `custid` int NOT NULL DEFAULT '0',
+  PRIMARY KEY (`id`),
+  KEY `custid` (`custid`),
+  KEY `hurs_runned_report_id` (`hurs_runned_report_id`),
+  KEY `hurs_report_results_id` (`hurs_report_results_id`)
+);
+
+DROP TABLE IF EXISTS `hurs_runned_cohorts`;
+CREATE TABLE `hurs_runned_cohorts` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `hurs_report_results_id` int NOT NULL,
+  `cohort_id` int NOT NULL,
+  `hurs_runned_report_id` int NOT NULL,
+  `custid` int NOT NULL DEFAULT '0',
+  PRIMARY KEY (`id`),
+  KEY `custid` (`custid`),
+  KEY `hurs_runned_report_id` (`hurs_runned_report_id`),
+  KEY `hurs_report_results_id` (`hurs_report_results_id`)
+);
+
+
+DROP TABLE IF EXISTS `hurs_customer_exclusions`;
+DROP TABLE IF EXISTS `hurs_customer_exclusion_types`;
+CREATE TABLE `hurs_customer_exclusion_types` (
+  `exclusion_id` int NOT NULL,
+  `exclusion_name` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `exclusion_description` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  PRIMARY KEY (`exclusion_id`)
+);
+
+
+CREATE TABLE `hurs_customer_exclusions` (
+  `white_label_id` int NOT NULL,
+  `report_id` int NOT NULL,
+  `customer_id` int NOT NULL,
+  `exclusion_id` int NOT NULL,
+  `exclusion_comments` varchar(255) CHARACTER SET utf8mb4 DEFAULT NULL,
+  PRIMARY KEY (`white_label_id`,`report_id`,`customer_id`,`exclusion_id`),
+  KEY `exclusion_id_idx` (`exclusion_id`),
+  CONSTRAINT `exclusion_id_fk` FOREIGN KEY (`exclusion_id`) REFERENCES `hurs_customer_exclusion_types` (`exclusion_id`) ON DELETE RESTRICT ON UPDATE RESTRICT
+);
+
+DROP TABLE IF EXISTS `hurs_cohort_details`;
+CREATE TABLE `hurs_cohort_details` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `cohort_size` int NOT NULL,
+  `cohort_frequency` varchar(127) CHARACTER SET utf8mb4 NOT NULL,
+  `white_label_id` int NOT NULL DEFAULT '0',
+  `criteria_id` int NOT NULL DEFAULT '0',
+  `cohort_name` varchar(50) CHARACTER SET utf8mb4 DEFAULT NULL,
+  `report_type` varchar(10) CHARACTER SET utf8mb4 DEFAULT NULL,
+  `fuel_type` varchar(10) CHARACTER SET utf8mb4 DEFAULT NULL,
+  `active` tinyint DEFAULT NULL,
+  PRIMARY KEY (`id`)
+);
+
+DROP TABLE IF EXISTS `exclude_from_cohort`;
+CREATE TABLE `exclude_from_cohort` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `hurs_runned_report_id` int NOT NULL,
+  `custid` int NOT NULL,
+  `date_excluded` int NOT NULL DEFAULT '0',
+  `reason` varchar(100) CHARACTER SET utf8mb4 NOT NULL,
+  PRIMARY KEY (`id`),
+  KEY `cohort` (`hurs_runned_report_id`),
+  KEY `custid` (`custid`),
+  KEY `rsniIdxMP` (`reason`)
+);
+
+
+
+DROP TABLE IF EXISTS `data_processing_log`;
+CREATE TABLE `data_processing_log` (
+  `id` bigint unsigned NOT NULL AUTO_INCREMENT,
+  `white_label_id` int NOT NULL DEFAULT '0',
+  `task_name` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `machine_name` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `username` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `status` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `is_scheduled` tinyint DEFAULT '0',
+  `message` text CHARACTER SET utf8mb4 NOT NULL,
+  `start_date` int unsigned NOT NULL DEFAULT '0',
+  `end_date` int unsigned NOT NULL DEFAULT '0',
+  `file_processed` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `file_size_bytes` bigint unsigned NOT NULL DEFAULT '0',
+  `total` int unsigned NOT NULL DEFAULT '0',
+  `success` int unsigned NOT NULL DEFAULT '0',
+  `fail` int unsigned NOT NULL DEFAULT '0',
+  `error_message` text CHARACTER SET utf8mb4 NOT NULL,
+  PRIMARY KEY (`id`,`start_date`),
+  KEY `idx_wl_id` (`white_label_id`),
+  KEY `idx_task` (`task_name`),
+  KEY `idx_status` (`status`),
+  KEY `idx_fp_sd_wl` (`file_processed`,`start_date`,`white_label_id`)
+);
+
+DROP TABLE IF EXISTS `data_files_received`;
+CREATE TABLE `data_files_received` (
+  `id` bigint unsigned NOT NULL AUTO_INCREMENT,
+  `white_label_id` int NOT NULL,
+  `uploaded_at` bigint NOT NULL,
+  `storage_method` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `storage_location` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `ingestion_type` varchar(16) CHARACTER SET utf8mb4 DEFAULT NULL,
+  `file_path` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `file_name` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `file_name_date` bigint DEFAULT NULL,
+  `original_file_size` bigint DEFAULT NULL,
+  `file_checksum` varchar(32) CHARACTER SET utf8mb4 NOT NULL,
+  `original_filename` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  PRIMARY KEY (`id`,`uploaded_at`),
+  KEY `uploaded_at_idx` (`uploaded_at`),
+  KEY `ingestion_type_idx` (`ingestion_type`),
+  KEY `storage_method_location_idx` (`storage_method`,`storage_location`),
+  KEY `file_name_path_idx` (`file_name`,`file_path`),
+  KEY `file_name_date_idx` (`file_name_date`)
+);
+
+DROP TABLE IF EXISTS `bill_history_raw`;
+CREATE TABLE `bill_history_raw` (
+  `rowid` bigint unsigned NOT NULL AUTO_INCREMENT,
+  `custid` int NOT NULL DEFAULT '0',
+  `period` int NOT NULL DEFAULT '0',
+  `billing_date` int NOT NULL DEFAULT '0',
+  `kw_usage` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `kw_amt` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `kw_usage_base` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `kw_usage_qf` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `kw_usage_tou` decimal(9,0) NOT NULL DEFAULT '0',
+  `therm_usage` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `therm_amt` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `therm_usage_base` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `therm_usage_qf` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `propane_usage` decimal(9,0) NOT NULL DEFAULT '0',
+  `propane_amt` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `propane_usage_base` decimal(9,0) NOT NULL DEFAULT '0',
+  `propane_usage_qf` decimal(9,0) NOT NULL DEFAULT '0',
+  `oil_usage` decimal(9,0) NOT NULL DEFAULT '0',
+  `oil_amt` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `oil_usage_base` decimal(9,0) NOT NULL DEFAULT '0',
+  `oil_usage_qf` decimal(9,0) NOT NULL DEFAULT '0',
+  `water_usage` decimal(12,3) NOT NULL DEFAULT '0.000',
+  `water_amt` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `water_usage_base` decimal(12,3) NOT NULL DEFAULT '0.000',
+  `water_usage_qf` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `kerosene_usage` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `kerosene_amt` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `kerosene_usage_base` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `kerosene_usage_qf` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `woodpellet_usage` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `woodpellet_amt` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `woodpellet_usage_base` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `woodpellet_usage_qf` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `woodlog_usage` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `woodlog_amt` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `woodlog_usage_base` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `woodlog_usage_qf` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `schedule_e` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `schedule_g` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `schedule_p` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `calc_id` int NOT NULL DEFAULT '0',
+  `year` int NOT NULL DEFAULT '0',
+  `kw_demand` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `elec_read_date` int NOT NULL DEFAULT '0',
+  `solardiff` int NOT NULL DEFAULT '0',
+  `kw_demand_charge` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `elec_dos` int NOT NULL DEFAULT '0',
+  `water_read_date` int NOT NULL DEFAULT '0',
+  `water_dos` int NOT NULL DEFAULT '0',
+  `reclaim_read_date` int NOT NULL DEFAULT '0',
+  `reclaim_usage` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `reclaim_charge` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `reclaim_dos` int NOT NULL DEFAULT '0',
+  `kw_TOU_segment1_usage_base` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `kw_TOU_segment1_amt` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `kw_TOU_segment2_usage_base` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `kw_TOU_segment2_amt` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `kw_TOU_segment3_usage_base` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `kw_TOU_segment3_amt` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `kwh_to_grid` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `sewer_amt` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `skw_demand` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `skw_total_charge` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `tkw_demand` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `tkw_total_charge` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `kwh_total_charge` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `water_total_charge` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `sa_id` bigint NOT NULL DEFAULT '0',
+  `source_filename` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `fuel_type` varchar(45) CHARACTER SET utf8mb4 NOT NULL,
+  `gas_read_date` int NOT NULL DEFAULT '0',
+  `sa_id_owh` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `meter_id_owh` varchar(255) CHARACTER SET utf8mb4 NOT NULL,
+  `therm_total_charge` decimal(9,2) NOT NULL DEFAULT '0.00',
+  `bill_doc_number` varchar(127) CHARACTER SET utf8mb4 NOT NULL,
+  PRIMARY KEY (`rowid`,`billing_date`),
+  KEY `billing_date` (`billing_date`),
+  KEY `custid_billing_date` (`custid`,`billing_date`),
+  KEY `custid_period_kw_usage` (`custid`,`period`,`kw_usage`),
+  KEY `fuel_type` (`fuel_type`),
+  KEY `source_filename` (`source_filename`)
+);
+
+DROP TABLE IF EXISTS `ami_normalized_usage`;
+CREATE TABLE `ami_normalized_usage` (
+  `custid` int NOT NULL,
+  `year` int NOT NULL,
+  `month` int NOT NULL,
+  `first_of_month` int NOT NULL,
+  `kw_generated` float NOT NULL,
+  `kw_consumed` float NOT NULL,
+  `validated_kw_generated` float NOT NULL,
+  `validated_kw_consumed` float NOT NULL,
+  `meter_id_owh` varchar(100) CHARACTER SET utf8mb4 NOT NULL,
+  `recorded_at` int NOT NULL,
+  `notes` text CHARACTER SET utf8mb4 NOT NULL,
+  `seconds_of_usage` int NOT NULL DEFAULT '0',
+  `contains_estimated_reads` int NOT NULL DEFAULT '2',
+  PRIMARY KEY (`custid`,`year`,`month`,`meter_id_owh`),
+  KEY `idx_ami_usage_year_month` (`year`,`month`),
+  KEY `idx_first_of_month` (`first_of_month`)
+);
+
+DROP TABLE IF EXISTS `ytb_gen_screen`;
+CREATE TABLE `ytb_gen_screen` (
+  `rowid` bigint unsigned NOT NULL AUTO_INCREMENT,
+  `custid` int NOT NULL DEFAULT '0',
+  `screen` varchar(20) CHARACTER SET utf8mb4 NOT NULL,
+  `equip_id` varchar(30) CHARACTER SET utf8mb4 NOT NULL,
+  `equip_subtype` varchar(75) CHARACTER SET utf8mb4 NOT NULL,
+  `e_value` varchar(500) CHARACTER SET utf8mb4 DEFAULT NULL,
+  `e_group` decimal(7,3) NOT NULL DEFAULT '0.000',
+  `e_seq` decimal(7,2) NOT NULL DEFAULT '0.00',
+  `display` tinyint NOT NULL DEFAULT '1',
+  `input_type` varchar(20) CHARACTER SET utf8mb4 NOT NULL,
+  `input_desc` varchar(100) CHARACTER SET utf8mb4 NOT NULL,
+  `selection_name` varchar(120) CHARACTER SET utf8mb4 NOT NULL,
+  `alt_name` varchar(30) CHARACTER SET utf8mb4 DEFAULT NULL,
+  `size` int DEFAULT NULL,
+  `white_label_id` int NOT NULL DEFAULT '0',
+  PRIMARY KEY (`rowid`,`custid`),
+  KEY `idx1` (`custid`,`screen`,`equip_id`,`equip_subtype`),
+  KEY `idx_white_label_id` (`white_label_id`)
+);
+
+
+drop table if exists extractValdationRulesConfig;
+Create table extractValdationRulesConfig
+(
+	id				int NOT NULL AUTO_INCREMENT,
+	white_label_id	int,
+    table_nme		varchar(255),
+    column_nme		varchar(255),
+    column_number	int,
+    validation_type	int,
+    validation_rule	varchar(255),
+    isNullCheck		varchar(3),
+    Active_Flag		varchar(255),
+    Error_message	varchar(255),
+    PRIMARY KEY		(id)
+);
+
+DROP TABLE IF EXISTS extractsConfig;
+ 
+CREATE TABLE extractsConfig (
+  id int NOT NULL AUTO_INCREMENT,
+  run_id int NOT NULL,
+  run_date date NOT NULL,
+  param_Name varchar(255) NOT NULL,
+  param_Value TEXT NOT NULL,
+  param_Desc TEXT NOT NULL,
+  param_id_link varchar(255) NOT NULL,
+  param_for_state varchar(255) NOT NULL,
+  param_Active varchar(255) NOT NULL,
+  run_Status varchar(255) NOT NULL,
+  PRIMARY KEY (`id`),
+  index (`run_id`)
+);
+
+-- SET FOREIGN_KEY_CHECKS = 1;
+
+
+
+
+
+

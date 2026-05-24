@@ -1,0 +1,581 @@
+id,run_id,run_date,param_Name,param_Value,param_Desc,param_id_link,param_for_state,param_Active,run_Status
+34,1,2023-09-26,inUsageStartDt,210101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+35,1,2023-09-26,inUsageEndDt,210101,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+36,1,2023-09-26,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+37,1,2023-09-26,inOpcoId,8000,"the opco id to extract for",1,0,Y,COMPLETED
+38,1,2023-09-26,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+39,1,2023-09-26,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+40,1,2023-09-26,inPremiseAccountInclude,Y,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+41,1,2023-09-26,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+42,1,2023-09-26,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+43,1,2023-09-26,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+44,1,2023-09-26,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+45,1,2023-09-26,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+46,1,2023-09-26,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+47,1,2023-09-26,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+48,1,2023-09-26,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+49,1,2023-09-26,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+50,1,2023-09-26,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+51,1,2023-09-26,inExtType,MS,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+52,1,2023-09-26,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+53,1,2023-09-26,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+54,2,2023-09-27,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+55,2,2023-09-27,inUsageEndDt,230928,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+56,2,2023-09-27,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+57,2,2023-09-27,inOpcoId,8000,"the opco id to extract for",1,0,Y,COMPLETED
+58,2,2023-09-27,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+59,2,2023-09-27,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+60,2,2023-09-27,inPremiseAccountInclude,N,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+61,2,2023-09-27,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+62,2,2023-09-27,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+63,2,2023-09-27,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+64,2,2023-09-27,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+65,2,2023-09-27,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+66,2,2023-09-27,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+67,2,2023-09-27,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+68,2,2023-09-27,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+69,2,2023-09-27,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+70,2,2023-09-27,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+71,2,2023-09-27,inExtType,CC,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+72,2,2023-09-27,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+73,2,2023-09-27,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+74,3,2023-11-14,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+75,3,2023-11-14,inUsageEndDt,231116,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+76,3,2023-11-14,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+77,3,2023-11-14,inOpcoId,8000,"the opco id to extract for",1,0,Y,COMPLETED
+78,3,2023-11-14,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+79,3,2023-11-14,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+80,3,2023-11-14,inPremiseAccountInclude,N,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+81,3,2023-11-14,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+82,3,2023-11-14,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+83,3,2023-11-14,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+84,3,2023-11-14,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+85,3,2023-11-14,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+86,3,2023-11-14,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+87,3,2023-11-14,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+88,3,2023-11-14,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+89,3,2023-11-14,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+90,3,2023-11-14,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+91,3,2023-11-14,inExtType,CC,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+92,3,2023-11-14,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+93,3,2023-11-14,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+94,4,2024-02-02,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+95,4,2024-02-02,inUsageEndDt,240301,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+96,4,2024-02-02,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+97,4,2024-02-02,inOpcoId,8000,"the opco id to extract for",1,0,Y,COMPLETED
+98,4,2024-02-02,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+99,4,2024-02-02,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+100,4,2024-02-02,inPremiseAccountInclude,N,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+101,4,2024-02-02,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+102,4,2024-02-02,inCohortId,119,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+103,4,2024-02-02,inCohortId,120,"cohort ids for savings extract format example :- '119|120'","ENO NC E Email",ENO,Y,COMPLETED
+104,4,2024-02-02,inCohortId,125,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+105,4,2024-02-02,inCohortId,126,"cohort ids for savings extract format example :- '119|120'","ENO SC E Paper",ENO,Y,COMPLETED
+106,4,2024-02-02,inCohortId,127,"cohort ids for savings extract format example :- '119|120'","ENO E Email",ENO,Y,COMPLETED
+107,4,2024-02-02,inCohortId,128,"cohort ids for savings extract format example :- '119|120'","ENO E Paper",ENO,Y,COMPLETED
+108,4,2024-02-02,inCohortId,182,"cohort ids for savings extract format example :- '119|120'","ENO ADM E Paper",ENO,Y,COMPLETED
+109,4,2024-02-02,inCohortId,456,"cohort ids for savings extract format example :- '119|120'","ENO FE1 refresh",ENO,Y,COMPLETED
+110,4,2024-02-02,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+111,4,2024-02-02,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+112,4,2024-02-02,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+113,4,2024-02-02,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+114,4,2024-02-02,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+115,4,2024-02-02,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+116,4,2024-02-02,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+117,4,2024-02-02,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+118,4,2024-02-02,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+119,4,2024-02-02,inExtType,MS,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+120,4,2024-02-02,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+121,4,2024-02-02,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+122,5,2024-03-26,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+123,5,2024-03-26,inUsageEndDt,240401,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+124,5,2024-03-26,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+125,5,2024-03-26,inOpcoId,8000,"the opco id to extract for",1,0,Y,COMPLETED
+126,5,2024-03-26,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+127,5,2024-03-26,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+128,5,2024-03-26,inPremiseAccountInclude,N,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+129,5,2024-03-26,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+130,5,2024-03-26,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+131,5,2024-03-26,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+132,5,2024-03-26,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+133,5,2024-03-26,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+134,5,2024-03-26,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+135,5,2024-03-26,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+136,5,2024-03-26,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+137,5,2024-03-26,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+138,5,2024-03-26,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+139,5,2024-03-26,inExtType,CC,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+140,5,2024-03-26,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+141,5,2024-03-26,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+142,6,2024-03-26,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+143,6,2024-03-26,inUsageEndDt,240415,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+144,6,2024-03-26,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+145,6,2024-03-26,inOpcoId,8000,"the opco id to extract for",1,0,Y,COMPLETED
+146,6,2024-03-26,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+147,6,2024-03-26,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+148,6,2024-03-26,inPremiseAccountInclude,N,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+149,6,2024-03-26,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+150,6,2024-03-26,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+151,6,2024-03-26,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+152,6,2024-03-26,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+153,6,2024-03-26,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+154,6,2024-03-26,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+155,6,2024-03-26,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+156,6,2024-03-26,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+157,6,2024-03-26,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+158,6,2024-03-26,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+159,6,2024-03-26,inExtType,CC,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+160,6,2024-03-26,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+161,6,2024-03-26,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+162,7,2024-07-17,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+163,7,2024-07-17,inUsageEndDt,240801,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+164,7,2024-07-17,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+165,7,2024-07-17,inOpcoId,8000,"the opco id to extract for",1,0,Y,COMPLETED
+166,7,2024-07-17,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+167,7,2024-07-17,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+168,7,2024-07-17,inPremiseAccountInclude,N,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+169,7,2024-07-17,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+170,7,2024-07-17,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+171,7,2024-07-17,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+172,7,2024-07-17,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+173,7,2024-07-17,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+174,7,2024-07-17,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+175,7,2024-07-17,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+176,7,2024-07-17,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+177,7,2024-07-17,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+178,7,2024-07-17,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+179,7,2024-07-17,inExtType,CC,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+180,7,2024-07-17,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+181,7,2024-07-17,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+185,8,2024-10-10,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+186,8,2024-10-10,inUsageEndDt,241011,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+187,8,2024-10-10,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+188,8,2024-10-10,inOpcoId,8000,"the opco id to extract for",1,0,Y,COMPLETED
+189,8,2024-10-10,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+190,8,2024-10-10,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+191,8,2024-10-10,inPremiseAccountInclude,Y,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+192,8,2024-10-10,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+193,8,2024-10-10,inCohortId,119,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+194,8,2024-10-10,inCohortId,120,"cohort ids for savings extract format example :- '119|120'","ENO NC E Email",ENO,Y,COMPLETED
+195,8,2024-10-10,inCohortId,125,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+196,8,2024-10-10,inCohortId,126,"cohort ids for savings extract format example :- '119|120'","ENO SC E Paper",ENO,Y,COMPLETED
+197,8,2024-10-10,inCohortId,127,"cohort ids for savings extract format example :- '119|120'","ENO E Email",ENO,Y,COMPLETED
+198,8,2024-10-10,inCohortId,128,"cohort ids for savings extract format example :- '119|120'","ENO E Paper",ENO,Y,COMPLETED
+199,8,2024-10-10,inCohortId,182,"cohort ids for savings extract format example :- '119|120'","ENO ADM E Paper",ENO,Y,COMPLETED
+200,8,2024-10-10,inCohortId,456,"cohort ids for savings extract format example :- '119|120'","ENO FE1 refresh",ENO,Y,COMPLETED
+201,8,2024-10-10,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+202,8,2024-10-10,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+203,8,2024-10-10,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+204,8,2024-10-10,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+205,8,2024-10-10,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+206,8,2024-10-10,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+207,8,2024-10-10,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+208,8,2024-10-10,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+209,8,2024-10-10,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+210,8,2024-10-10,inExtType,MS,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+211,8,2024-10-10,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+212,8,2024-10-10,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+213,8,2024-10-10,inRateDetails,Y,"Determines if to Generate file for rate code details or not",1,0,Y,COMPLETED
+214,8,2024-10-10,inRewardsExtract,Y,"Determines if to generate a file for rewards extract",1,0,Y,COMPLETED
+215,9,2024-07-03,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+216,9,2024-07-03,inUsageEndDt,241011,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+217,9,2024-07-03,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+218,9,2024-07-03,inOpcoId,8000,"the opco id to extract for",1,0,Y,COMPLETED
+219,9,2024-07-03,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+220,9,2024-07-03,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+221,9,2024-07-03,inPremiseAccountInclude,Y,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+222,9,2024-07-03,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+223,9,2024-07-03,inCohortId,119,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+224,9,2024-07-03,inCohortId,120,"cohort ids for savings extract format example :- '119|120'","ENO NC E Email",ENO,Y,COMPLETED
+225,9,2024-07-03,inCohortId,125,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+226,9,2024-07-03,inCohortId,126,"cohort ids for savings extract format example :- '119|120'","ENO SC E Paper",ENO,Y,COMPLETED
+227,9,2024-07-03,inCohortId,127,"cohort ids for savings extract format example :- '119|120'","ENO E Email",ENO,Y,COMPLETED
+228,9,2024-07-03,inCohortId,128,"cohort ids for savings extract format example :- '119|120'","ENO E Paper",ENO,Y,COMPLETED
+229,9,2024-07-03,inCohortId,182,"cohort ids for savings extract format example :- '119|120'","ENO ADM E Paper",ENO,Y,COMPLETED
+230,9,2024-07-03,inCohortId,456,"cohort ids for savings extract format example :- '119|120'","ENO FE1 refresh",ENO,Y,COMPLETED
+231,9,2024-07-03,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+232,9,2024-07-03,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+233,9,2024-07-03,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+234,9,2024-07-03,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+235,9,2024-07-03,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+236,9,2024-07-03,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+237,9,2024-07-03,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+238,9,2024-07-03,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+239,9,2024-07-03,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+240,9,2024-07-03,inExtType,CC,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+241,9,2024-07-03,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+242,9,2024-07-03,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+243,9,2024-07-03,inRateDetails,Y,"Determines if to Generate file for rate code details or not",1,0,Y,COMPLETED
+244,9,2024-07-03,inRewardsExtract,Y,"Determines if to generate a file for rewards extract",1,0,Y,COMPLETED
+245,10,2024-07-03,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,Completed
+246,10,2024-07-03,inUsageEndDt,241204,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,Completed
+247,10,2024-07-03,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,Completed
+248,10,2024-07-03,inOpcoId,8000,"the opco id to extract for",1,0,Y,Completed
+249,10,2024-07-03,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,Completed
+250,10,2024-07-03,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,Completed
+251,10,2024-07-03,inPremiseAccountInclude,Y,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,Completed
+252,10,2024-07-03,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,Completed
+253,10,2024-07-03,inCohortId,119,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,Completed
+254,10,2024-07-03,inCohortId,120,"cohort ids for savings extract format example :- '119|120'","ENO NC E Email",ENO,Y,Completed
+255,10,2024-07-03,inCohortId,125,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,Completed
+256,10,2024-07-03,inCohortId,126,"cohort ids for savings extract format example :- '119|120'","ENO SC E Paper",ENO,Y,Completed
+257,10,2024-07-03,inCohortId,127,"cohort ids for savings extract format example :- '119|120'","ENO E Email",ENO,Y,Completed
+258,10,2024-07-03,inCohortId,128,"cohort ids for savings extract format example :- '119|120'","ENO E Paper",ENO,Y,Completed
+259,10,2024-07-03,inCohortId,182,"cohort ids for savings extract format example :- '119|120'","ENO ADM E Paper",ENO,Y,Completed
+260,10,2024-07-03,inCohortId,456,"cohort ids for savings extract format example :- '119|120'","ENO FE1 refresh",ENO,Y,Completed
+261,10,2024-07-03,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,Completed
+262,10,2024-07-03,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,Completed
+263,10,2024-07-03,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,Completed
+264,10,2024-07-03,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,Completed
+265,10,2024-07-03,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,Completed
+266,10,2024-07-03,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,Completed
+267,10,2024-07-03,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,Completed
+268,10,2024-07-03,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,Completed
+269,10,2024-07-03,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,Completed
+270,10,2024-07-03,inExtType,CC,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,Completed
+271,10,2024-07-03,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,Completed
+272,10,2024-07-03,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,Completed
+273,10,2024-07-03,inRateDetails,Y,"Determines if to Generate file for rate code details or not",1,0,Y,Completed
+274,10,2024-07-03,inRewardsExtract,Y,"Determines if to generate a file for rewards extract",1,0,Y,Completed
+276,11,2024-12-05,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+277,11,2024-12-05,inUsageEndDt,241205,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+278,11,2024-12-05,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+279,11,2024-12-05,inOpcoId,8000,"the opco id to extract for",1,0,Y,COMPLETED
+280,11,2024-12-05,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+281,11,2024-12-05,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+282,11,2024-12-05,inPremiseAccountInclude,Y,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+283,11,2024-12-05,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+284,11,2024-12-05,inCohortId,119,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+285,11,2024-12-05,inCohortId,120,"cohort ids for savings extract format example :- '119|120'","ENO NC E Email",ENO,Y,COMPLETED
+286,11,2024-12-05,inCohortId,125,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+287,11,2024-12-05,inCohortId,126,"cohort ids for savings extract format example :- '119|120'","ENO SC E Paper",ENO,Y,COMPLETED
+288,11,2024-12-05,inCohortId,127,"cohort ids for savings extract format example :- '119|120'","ENO E Email",ENO,Y,COMPLETED
+289,11,2024-12-05,inCohortId,128,"cohort ids for savings extract format example :- '119|120'","ENO E Paper",ENO,Y,COMPLETED
+290,11,2024-12-05,inCohortId,182,"cohort ids for savings extract format example :- '119|120'","ENO ADM E Paper",ENO,Y,COMPLETED
+291,11,2024-12-05,inCohortId,456,"cohort ids for savings extract format example :- '119|120'","ENO FE1 refresh",ENO,Y,COMPLETED
+292,11,2024-12-05,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+293,11,2024-12-05,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+294,11,2024-12-05,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+295,11,2024-12-05,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+296,11,2024-12-05,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+297,11,2024-12-05,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+298,11,2024-12-05,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+299,11,2024-12-05,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+300,11,2024-12-05,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+301,11,2024-12-05,inExtType,CC,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+302,11,2024-12-05,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+303,11,2024-12-05,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+304,11,2024-12-05,inRateDetails,Y,"Determines if to Generate file for rate code details or not",1,0,Y,COMPLETED
+305,11,2024-12-05,inRewardsExtract,Y,"Determines if to generate a file for rewards extract",1,0,Y,COMPLETED
+2367,12,2024-12-05,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+2368,12,2024-12-05,inUsageEndDt,241205,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+2369,12,2024-12-05,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+2370,12,2024-12-05,inOpcoId,8000,"the opco id to extract for",1,0,Y,COMPLETED
+2371,12,2024-12-05,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+2372,12,2024-12-05,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+2373,12,2024-12-05,inPremiseAccountInclude,Y,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+2374,12,2024-12-05,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+2375,12,2024-12-05,inCohortId,119,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+2376,12,2024-12-05,inCohortId,120,"cohort ids for savings extract format example :- '119|120'","ENO NC E Email",ENO,Y,COMPLETED
+2377,12,2024-12-05,inCohortId,125,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+2378,12,2024-12-05,inCohortId,126,"cohort ids for savings extract format example :- '119|120'","ENO SC E Paper",ENO,Y,COMPLETED
+2379,12,2024-12-05,inCohortId,127,"cohort ids for savings extract format example :- '119|120'","ENO E Email",ENO,Y,COMPLETED
+2380,12,2024-12-05,inCohortId,128,"cohort ids for savings extract format example :- '119|120'","ENO E Paper",ENO,Y,COMPLETED
+2381,12,2024-12-05,inCohortId,182,"cohort ids for savings extract format example :- '119|120'","ENO ADM E Paper",ENO,Y,COMPLETED
+2382,12,2024-12-05,inCohortId,456,"cohort ids for savings extract format example :- '119|120'","ENO FE1 refresh",ENO,Y,COMPLETED
+2383,12,2024-12-05,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+2384,12,2024-12-05,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+2385,12,2024-12-05,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+2386,12,2024-12-05,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+2387,12,2024-12-05,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+2388,12,2024-12-05,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+2389,12,2024-12-05,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+2390,12,2024-12-05,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+2391,12,2024-12-05,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+2392,12,2024-12-05,inExtType,CC,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+2393,12,2024-12-05,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+2394,12,2024-12-05,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+2395,12,2024-12-05,inRateDetails,Y,"Determines if to Generate file for rate code details or not",1,0,Y,COMPLETED
+2396,12,2024-12-05,inRewardsExtract,Y,"Determines if to generate a file for rewards extract",1,0,Y,COMPLETED
+2398,13,2024-12-16,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+2399,13,2024-12-16,inUsageEndDt,241219,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+2400,13,2024-12-16,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+2401,13,2024-12-16,inOpcoId,8000,"the opco id to extract for",1,0,Y,COMPLETED
+2402,13,2024-12-16,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+2403,13,2024-12-16,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+2404,13,2024-12-16,inPremiseAccountInclude,Y,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+2405,13,2024-12-16,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+2406,13,2024-12-16,inCohortId,119,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+2407,13,2024-12-16,inCohortId,120,"cohort ids for savings extract format example :- '119|120'","ENO NC E Email",ENO,Y,COMPLETED
+2408,13,2024-12-16,inCohortId,125,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+2409,13,2024-12-16,inCohortId,126,"cohort ids for savings extract format example :- '119|120'","ENO SC E Paper",ENO,Y,COMPLETED
+2410,13,2024-12-16,inCohortId,127,"cohort ids for savings extract format example :- '119|120'","ENO E Email",ENO,Y,COMPLETED
+2411,13,2024-12-16,inCohortId,128,"cohort ids for savings extract format example :- '119|120'","ENO E Paper",ENO,Y,COMPLETED
+2412,13,2024-12-16,inCohortId,182,"cohort ids for savings extract format example :- '119|120'","ENO ADM E Paper",ENO,Y,COMPLETED
+2413,13,2024-12-16,inCohortId,456,"cohort ids for savings extract format example :- '119|120'","ENO FE1 refresh",ENO,Y,COMPLETED
+2414,13,2024-12-16,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+2415,13,2024-12-16,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+2416,13,2024-12-16,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+2417,13,2024-12-16,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+2418,13,2024-12-16,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+2419,13,2024-12-16,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+2420,13,2024-12-16,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+2421,13,2024-12-16,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+2422,13,2024-12-16,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+2423,13,2024-12-16,inExtType,CC,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+2424,13,2024-12-16,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+2425,13,2024-12-16,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+2426,13,2024-12-16,inRateDetails,Y,"Determines if to Generate file for rate code details or not",1,0,Y,COMPLETED
+2427,13,2024-12-16,inRewardsExtract,Y,"Determines if to generate a file for rewards extract",1,0,Y,COMPLETED
+2428,14,2025-01-07,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+2429,14,2025-01-07,inUsageEndDt,250106,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+2430,14,2025-01-07,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+2431,14,2025-01-07,inOpcoId,8000,"the opco id to extract for",1,0,Y,COMPLETED
+2432,14,2025-01-07,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+2433,14,2025-01-07,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+2434,14,2025-01-07,inPremiseAccountInclude,Y,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+2435,14,2025-01-07,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+2436,14,2025-01-07,inCohortId,119,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+2437,14,2025-01-07,inCohortId,120,"cohort ids for savings extract format example :- '119|120'","ENO NC E Email",ENO,Y,COMPLETED
+2438,14,2025-01-07,inCohortId,125,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+2439,14,2025-01-07,inCohortId,126,"cohort ids for savings extract format example :- '119|120'","ENO SC E Paper",ENO,Y,COMPLETED
+2440,14,2025-01-07,inCohortId,127,"cohort ids for savings extract format example :- '119|120'","ENO E Email",ENO,Y,COMPLETED
+2441,14,2025-01-07,inCohortId,128,"cohort ids for savings extract format example :- '119|120'","ENO E Paper",ENO,Y,COMPLETED
+2442,14,2025-01-07,inCohortId,182,"cohort ids for savings extract format example :- '119|120'","ENO ADM E Paper",ENO,Y,COMPLETED
+2443,14,2025-01-07,inCohortId,456,"cohort ids for savings extract format example :- '119|120'","ENO FE1 refresh",ENO,Y,COMPLETED
+2444,14,2025-01-07,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+2445,14,2025-01-07,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+2446,14,2025-01-07,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+2447,14,2025-01-07,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+2448,14,2025-01-07,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+2449,14,2025-01-07,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+2450,14,2025-01-07,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+2451,14,2025-01-07,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+2452,14,2025-01-07,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+2453,14,2025-01-07,inExtType,CC,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+2454,14,2025-01-07,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+2455,14,2025-01-07,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+2456,14,2025-01-07,inRateDetails,Y,"Determines if to Generate file for rate code details or not",1,0,Y,COMPLETED
+2457,14,2025-01-07,inRewardsExtract,Y,"Determines if to generate a file for rewards extract",1,0,Y,COMPLETED
+2500,0,0000-00-00,tblCustIdsFilter,msExtCustidsFilter,"extract custid filter table name",ms,0,Y,COMPLETED
+2501,0,0000-00-00,tblCustIdsOvrlps,msExtCustidsOverlap,"extract overlap detection list",ms,0,Y,COMPLETED
+2502,0,0000-00-00,tblCustIdslgnInfo,msExtCustidsLgnInfo,"extract login info list",ms,0,Y,COMPLETED
+2503,0,0000-00-00,tblCustExclsns,msExtCustomerExclusionData,"extract cohort extract table",ms,0,Y,COMPLETED
+2504,0,0000-00-00,tblChrtLst,msExtCohortList,"extract cohort extract table",ms,0,Y,COMPLETED
+2505,0,0000-00-00,tblCustData,msExtCustomerData,"extract customer data extract table",ms,0,Y,COMPLETED
+2506,0,0000-00-00,tblTmpRawBill,msExtRawBillData,"extract raw billing extract table",ms,0,Y,COMPLETED
+2507,0,0000-00-00,tblTmpAmiBill,msExtAmiBillData,"extract ami billing extract table",ms,0,Y,COMPLETED
+2508,0,0000-00-00,tblHursExclsn,msExtHursExclusionList,"extract hurs exclusions list",ms,0,Y,COMPLETED
+2509,0,0000-00-00,tblCstActPrms,msExtCustAcctPremseMappingData,"extract cust account premise id mapping table",ms,0,Y,COMPLETED
+2510,0,0000-00-00,tblCstActPrmsWv,msExtCustAcctPremseMappingDataWV,"extract cust account premise id mapping validation table",ms,0,Y,COMPLETED
+2511,0,0000-00-00,tblRewards,msExtCustRewardsExtract,"extract customer rewards table",ms,0,Y,COMPLETED
+2512,0,0000-00-00,tblMeterInfo,msExtMeterInfo,"extract meter info table name",ms,0,Y,COMPLETED
+2513,0,0000-00-00,tblTreatment,msTreatment,"extract meter info table name",ms,0,Y,COMPLETED
+2514,0,0000-00-00,tblCustIdsFilter,ccExtCustidsFilter,"extract custid filter table name",cc,0,Y,COMPLETED
+2515,0,0000-00-00,tblCustIdsOvrlps,ccExtCustidsOverlap,"extract overlap detection list",cc,0,Y,COMPLETED
+2516,0,0000-00-00,tblCustIdslgnInfo,ccExtCustidsLgnInfo,"extract login info list",cc,0,Y,COMPLETED
+2517,0,0000-00-00,tblChrtLst,ccExtCohortList,"extract cohort extract table",cc,0,Y,COMPLETED
+2518,0,0000-00-00,tblCustExclsns,ccExtCustomerExclusionData,"extract cohort extract table",cc,0,Y,COMPLETED
+2519,0,0000-00-00,tblCustData,ccExtCustomerData,"extract customer data extract table",cc,0,Y,COMPLETED
+2520,0,0000-00-00,tblTmpRawBill,ccExtRawBillData,"extract raw billing extract table",cc,0,Y,COMPLETED
+2521,0,0000-00-00,tblTmpAmiBill,ccExtAmiBillData,"extract ami billing extract table",cc,0,Y,COMPLETED
+2522,0,0000-00-00,tblHursExclsn,ccExtHursExclusionList,"extract hurs exclusions list",cc,0,Y,COMPLETED
+2523,0,0000-00-00,tblCstActPrms,ccExtCustAcctPremseMappingData,"extract cust account premise id mapping table",cc,0,Y,COMPLETED
+2524,0,0000-00-00,tblCstActPrmsWv,ccExtCustAcctPremseMappingDataWV,"extract cust account premise id mapping validation table",cc,0,Y,COMPLETED
+2525,0,0000-00-00,tblRewards,ccExtCustRewardsExtract,"extract customer rewards table",cc,0,Y,COMPLETED
+2526,0,0000-00-00,tblMeterInfo,ccExtMeterInfo,"extract meter info table name",cc,0,Y,COMPLETED
+2527,0,0000-00-00,tblTreatment,ccTreatment,"extract meter info table name",cc,0,Y,COMPLETED
+2528,0,0000-00-00,tblCustIdsFilter,wpExtCustidsFilter,"extract custid filter table name",wp,0,Y,COMPLETED
+2529,0,0000-00-00,tblCustIdsOvrlps,wpExtCustidsOverlap,"extract overlap detection list",wp,0,Y,COMPLETED
+2530,0,0000-00-00,tblCustIdslgnInfo,wpExtCustidsLgnInfo,"extract login info list",wp,0,Y,COMPLETED
+2531,0,0000-00-00,tblChrtLst,wpExtCohortList,"extract cohort extract table",wp,0,Y,COMPLETED
+2532,0,0000-00-00,tblCustExclsns,wpExtCustomerExclusionData,"extract cohort extract table",wp,0,Y,COMPLETED
+2533,0,0000-00-00,tblCustData,wpExtCustomerData,"extract customer data extract table",wp,0,Y,COMPLETED
+2534,0,0000-00-00,tblTmpRawBill,wpExtRawBillData,"extract raw billing extract table",wp,0,Y,COMPLETED
+2535,0,0000-00-00,tblTmpAmiBill,wpExtAmiBillData,"extract ami billing extract table",wp,0,Y,COMPLETED
+2536,0,0000-00-00,tblHursExclsn,wpExtHursExclusionList,"extract hurs exclusions list",wp,0,Y,COMPLETED
+2537,0,0000-00-00,tblCstActPrms,wpExtCustAcctPremseMappingData,"extract cust account premise id mapping table",wp,0,Y,COMPLETED
+2538,0,0000-00-00,tblCstActPrmsWv,wpExtCustAcctPremseMappingDataWV,"extract cust account premise id mapping validation table",wp,0,Y,COMPLETED
+2539,0,0000-00-00,tblRewards,wpExtCustRewardsExtract,"extract customer rewards table",wp,0,Y,COMPLETED
+2540,0,0000-00-00,tblMeterInfo,wpExtMeterInfo,"extract meter info table name",wp,0,Y,COMPLETED
+2541,0,0000-00-00,tblTreatment,wpTreatment,"extract meter info table name",wp,0,Y,COMPLETED
+2542,15,2025-04-07,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+2543,15,2025-04-07,inUsageEndDt,250407,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+2544,15,2025-04-07,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+2545,15,2025-04-07,inOpcoId,8000,"the opco id to extract for",1,0,Y,COMPLETED
+2546,15,2025-04-07,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+2547,15,2025-04-07,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+2548,15,2025-04-07,inPremiseAccountInclude,Y,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+2549,15,2025-04-07,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+2550,15,2025-04-07,inCohortId,119,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+2551,15,2025-04-07,inCohortId,120,"cohort ids for savings extract format example :- '119|120'","ENO NC E Email",ENO,Y,COMPLETED
+2552,15,2025-04-07,inCohortId,125,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+2553,15,2025-04-07,inCohortId,126,"cohort ids for savings extract format example :- '119|120'","ENO SC E Paper",ENO,Y,COMPLETED
+2554,15,2025-04-07,inCohortId,127,"cohort ids for savings extract format example :- '119|120'","ENO E Email",ENO,Y,COMPLETED
+2555,15,2025-04-07,inCohortId,128,"cohort ids for savings extract format example :- '119|120'","ENO E Paper",ENO,Y,COMPLETED
+2556,15,2025-04-07,inCohortId,182,"cohort ids for savings extract format example :- '119|120'","ENO ADM E Paper",ENO,Y,COMPLETED
+2557,15,2025-04-07,inCohortId,456,"cohort ids for savings extract format example :- '119|120'","ENO FE1 refresh",ENO,Y,COMPLETED
+2558,15,2025-04-07,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+2559,15,2025-04-07,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+2560,15,2025-04-07,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+2561,15,2025-04-07,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+2562,15,2025-04-07,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+2563,15,2025-04-07,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+2564,15,2025-04-07,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+2565,15,2025-04-07,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+2566,15,2025-04-07,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+2567,15,2025-04-07,inExtType,CC,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+2568,15,2025-04-07,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+2569,15,2025-04-07,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+2570,15,2025-04-07,inRateDetails,Y,"Determines if to Generate file for rate code details or not",1,0,Y,COMPLETED
+2571,15,2025-04-07,inRewardsExtract,Y,"Determines if to generate a file for rewards extract",1,0,Y,COMPLETED
+2572,16,2025-07-08,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+2573,16,2025-07-08,inUsageEndDt,250709,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+2574,16,2025-07-08,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+2575,16,2025-07-08,inOpcoId,8000,"the opco id to extract for",1,0,Y,COMPLETED
+2576,16,2025-07-08,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+2577,16,2025-07-08,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+2578,16,2025-07-08,inPremiseAccountInclude,Y,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+2579,16,2025-07-08,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+2580,16,2025-07-08,inCohortId,119,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+2581,16,2025-07-08,inCohortId,120,"cohort ids for savings extract format example :- '119|120'","ENO NC E Email",ENO,Y,COMPLETED
+2582,16,2025-07-08,inCohortId,125,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+2583,16,2025-07-08,inCohortId,126,"cohort ids for savings extract format example :- '119|120'","ENO SC E Paper",ENO,Y,COMPLETED
+2584,16,2025-07-08,inCohortId,127,"cohort ids for savings extract format example :- '119|120'","ENO E Email",ENO,Y,COMPLETED
+2585,16,2025-07-08,inCohortId,128,"cohort ids for savings extract format example :- '119|120'","ENO E Paper",ENO,Y,COMPLETED
+2586,16,2025-07-08,inCohortId,182,"cohort ids for savings extract format example :- '119|120'","ENO ADM E Paper",ENO,Y,COMPLETED
+2587,16,2025-07-08,inCohortId,456,"cohort ids for savings extract format example :- '119|120'","ENO FE1 refresh",ENO,Y,COMPLETED
+2588,16,2025-07-08,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+2589,16,2025-07-08,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+2590,16,2025-07-08,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+2591,16,2025-07-08,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+2592,16,2025-07-08,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+2593,16,2025-07-08,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+2594,16,2025-07-08,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+2595,16,2025-07-08,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+2596,16,2025-07-08,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+2597,16,2025-07-08,inExtType,CC,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+2598,16,2025-07-08,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+2599,16,2025-07-08,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+2600,16,2025-07-08,inRateDetails,Y,"Determines if to Generate file for rate code details or not",1,0,Y,COMPLETED
+2601,16,2025-07-08,inRewardsExtract,Y,"Determines if to generate a file for rewards extract",1,0,Y,COMPLETED
+2602,17,2025-09-02,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+2603,17,2025-09-02,inUsageEndDt,250902,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+2604,17,2025-09-02,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+2605,17,2025-09-02,inOpcoId,8000,"the opco id to extract for",1,0,Y,COMPLETED
+2606,17,2025-09-02,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+2607,17,2025-09-02,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+2608,17,2025-09-02,inPremiseAccountInclude,Y,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+2609,17,2025-09-02,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+2610,17,2025-09-02,inCohortId,119,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+2611,17,2025-09-02,inCohortId,120,"cohort ids for savings extract format example :- '119|120'","ENO NC E Email",ENO,Y,COMPLETED
+2612,17,2025-09-02,inCohortId,125,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+2613,17,2025-09-02,inCohortId,126,"cohort ids for savings extract format example :- '119|120'","ENO SC E Paper",ENO,Y,COMPLETED
+2614,17,2025-09-02,inCohortId,127,"cohort ids for savings extract format example :- '119|120'","ENO E Email",ENO,Y,COMPLETED
+2615,17,2025-09-02,inCohortId,128,"cohort ids for savings extract format example :- '119|120'","ENO E Paper",ENO,Y,COMPLETED
+2616,17,2025-09-02,inCohortId,182,"cohort ids for savings extract format example :- '119|120'","ENO ADM E Paper",ENO,Y,COMPLETED
+2617,17,2025-09-02,inCohortId,456,"cohort ids for savings extract format example :- '119|120'","ENO FE1 refresh",ENO,Y,COMPLETED
+2618,17,2025-09-02,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+2619,17,2025-09-02,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+2620,17,2025-09-02,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+2621,17,2025-09-02,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+2622,17,2025-09-02,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+2623,17,2025-09-02,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+2624,17,2025-09-02,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+2625,17,2025-09-02,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+2626,17,2025-09-02,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+2627,17,2025-09-02,inExtType,CC,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+2628,17,2025-09-02,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+2629,17,2025-09-02,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+2630,17,2025-09-02,inRateDetails,Y,"Determines if to Generate file for rate code details or not",1,0,Y,COMPLETED
+2631,17,2025-09-02,inRewardsExtract,Y,"Determines if to generate a file for rewards extract",1,0,Y,COMPLETED
+2632,18,2025-09-22,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+2633,18,2025-09-22,inUsageEndDt,250922,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+2634,18,2025-09-22,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+2635,18,2025-09-22,inOpcoId,8000,"the opco id to extract for",1,0,Y,COMPLETED
+2636,18,2025-09-22,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+2637,18,2025-09-22,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+2638,18,2025-09-22,inPremiseAccountInclude,Y,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+2639,18,2025-09-22,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+2640,18,2025-09-22,inCohortId,119,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+2641,18,2025-09-22,inCohortId,120,"cohort ids for savings extract format example :- '119|120'","ENO NC E Email",ENO,Y,COMPLETED
+2642,18,2025-09-22,inCohortId,125,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+2643,18,2025-09-22,inCohortId,126,"cohort ids for savings extract format example :- '119|120'","ENO SC E Paper",ENO,Y,COMPLETED
+2644,18,2025-09-22,inCohortId,127,"cohort ids for savings extract format example :- '119|120'","ENO E Email",ENO,Y,COMPLETED
+2645,18,2025-09-22,inCohortId,128,"cohort ids for savings extract format example :- '119|120'","ENO E Paper",ENO,Y,COMPLETED
+2646,18,2025-09-22,inCohortId,182,"cohort ids for savings extract format example :- '119|120'","ENO ADM E Paper",ENO,Y,COMPLETED
+2647,18,2025-09-22,inCohortId,456,"cohort ids for savings extract format example :- '119|120'","ENO FE1 refresh",ENO,Y,COMPLETED
+2648,18,2025-09-22,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+2649,18,2025-09-22,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+2650,18,2025-09-22,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+2651,18,2025-09-22,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+2652,18,2025-09-22,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+2653,18,2025-09-22,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+2654,18,2025-09-22,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+2655,18,2025-09-22,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+2656,18,2025-09-22,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+2657,18,2025-09-22,inExtType,CC,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+2658,18,2025-09-22,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+2659,18,2025-09-22,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+2660,18,2025-09-22,inRateDetails,Y,"Determines if to Generate file for rate code details or not",1,0,Y,COMPLETED
+2661,18,2025-09-22,inRewardsExtract,Y,"Determines if to generate a file for rewards extract",1,0,Y,COMPLETED
+2663,19,2025-10-02,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+2664,19,2025-10-02,inUsageEndDt,251001,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+2665,19,2025-10-02,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+2666,19,2025-10-02,inOpcoId,0,"the opco id to extract for",1,0,Y,COMPLETED
+2667,19,2025-10-02,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+2668,19,2025-10-02,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+2669,19,2025-10-02,inPremiseAccountInclude,Y,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+2670,19,2025-10-02,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+2671,19,2025-10-02,inCohortId,119,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+2672,19,2025-10-02,inCohortId,120,"cohort ids for savings extract format example :- '119|120'","ENO NC E Email",ENO,Y,COMPLETED
+2673,19,2025-10-02,inCohortId,125,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+2674,19,2025-10-02,inCohortId,126,"cohort ids for savings extract format example :- '119|120'","ENO SC E Paper",ENO,Y,COMPLETED
+2675,19,2025-10-02,inCohortId,127,"cohort ids for savings extract format example :- '119|120'","ENO E Email",ENO,Y,COMPLETED
+2676,19,2025-10-02,inCohortId,128,"cohort ids for savings extract format example :- '119|120'","ENO E Paper",ENO,Y,COMPLETED
+2677,19,2025-10-02,inCohortId,182,"cohort ids for savings extract format example :- '119|120'","ENO ADM E Paper",ENO,Y,COMPLETED
+2678,19,2025-10-02,inCohortId,456,"cohort ids for savings extract format example :- '119|120'","ENO FE1 refresh",ENO,Y,COMPLETED
+2679,19,2025-10-02,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+2680,19,2025-10-02,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+2681,19,2025-10-02,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+2682,19,2025-10-02,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+2683,19,2025-10-02,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+2684,19,2025-10-02,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+2685,19,2025-10-02,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+2686,19,2025-10-02,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+2687,19,2025-10-02,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+2688,19,2025-10-02,inExtType,CC,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+2689,19,2025-10-02,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+2690,19,2025-10-02,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+2691,19,2025-10-02,inRateDetails,Y,"Determines if to Generate file for rate code details or not",1,0,Y,COMPLETED
+2692,19,2025-10-02,inRewardsExtract,Y,"Determines if to generate a file for rewards extract",1,0,Y,COMPLETED
+2694,20,2025-10-06,inUsageStartDt,180101,"Start Date for extract i.e 220101",1,0,Y,COMPLETED
+2695,20,2025-10-06,inUsageEndDt,251009,"End Date for extract i.e 220201 if this is same as inUsageStartDt then one month will be added to this date parameter",1,0,Y,COMPLETED
+2696,20,2025-10-06,inWhiteLabelId,38,"Vendor or cutomer id for extract i.e 46 for excel",1,0,Y,COMPLETED
+2697,20,2025-10-06,inOpcoId,8000,"the opco id to extract for",1,0,Y,COMPLETED
+2698,20,2025-10-06,inCustidStart,0,"The Start of range of custids to filter on; must be greater than or equal to 0; must be less than the 'inCustidEnd' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+2699,20,2025-10-06,inCustidEnd,0,"The End of range of custids to filter on; must be greater than 0; must be Greater than the 'inCustidStart' parameter; LEAVE NULL FOR ALL CUSTIDS EXTRACT",1,0,Y,COMPLETED
+2700,20,2025-10-06,inPremiseAccountInclude,Y,"If needed to include the custids; accountid and premise id extract also; Y =>  include; N => Dont Include",1,0,Y,COMPLETED
+2701,20,2025-10-06,inLogYesNo,Y,"Parameter to Enable or disable logging Y => Enabled ; N => Disabled",1,0,Y,COMPLETED
+2702,20,2025-10-06,inCohortId,119,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+2703,20,2025-10-06,inCohortId,120,"cohort ids for savings extract format example :- '119|120'","ENO NC E Email",ENO,Y,COMPLETED
+2704,20,2025-10-06,inCohortId,125,"cohort ids for savings extract format example :- '119|120'","ENO SC E Email",ENO,Y,COMPLETED
+2705,20,2025-10-06,inCohortId,126,"cohort ids for savings extract format example :- '119|120'","ENO SC E Paper",ENO,Y,COMPLETED
+2706,20,2025-10-06,inCohortId,127,"cohort ids for savings extract format example :- '119|120'","ENO E Email",ENO,Y,COMPLETED
+2707,20,2025-10-06,inCohortId,128,"cohort ids for savings extract format example :- '119|120'","ENO E Paper",ENO,Y,COMPLETED
+2708,20,2025-10-06,inCohortId,182,"cohort ids for savings extract format example :- '119|120'","ENO ADM E Paper",ENO,Y,COMPLETED
+2709,20,2025-10-06,inCohortId,456,"cohort ids for savings extract format example :- '119|120'","ENO FE1 refresh",ENO,Y,COMPLETED
+2710,20,2025-10-06,scrptMailTo,93bff3d2.franklinenergy.onmicrosoft.com@amer.teams.ms,"email(s) the analysis and log files are to be sent to","General - Xcel Monthly Extract Updates",0,N,COMPLETED
+2711,20,2025-10-06,scrptMailTo,saarim.sadla@gmail.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+2712,20,2025-10-06,scrptMailTo,cmcdonnell@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Cameron McDonnell",0,N,COMPLETED
+2713,20,2025-10-06,scrptMailTo,saarim.aatri-sadla@franklinenergy.com,"email(s) the analysis and log files are to be sent to","Saarim Sadla",0,Y,COMPLETED
+2714,20,2025-10-06,inValidationEnabled,Y,"Parameter to enable or disable validation Y :-> Enabled; N:-> disabled",1,0,Y,COMPLETED
+2715,20,2025-10-06,inValidationType,ALL,"The type of validation to run; i.e 1 :-> Pattern matching only; 2 :-> Value Matching only; 'ALL' :-> all types",1,0,Y,COMPLETED
+2716,20,2025-10-06,inValidationFlag,Y,"The the status of validations to perform; i.e 'Y' :-> Active only; 'N' :-> In Active only; 'ALL' :-> all statuses",1,0,Y,COMPLETED
+2717,20,2025-10-06,inIsSample,N,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+2718,20,2025-10-06,inSampleSize,0,"Determines if to auto upload files to ECMX s3 or not; i.e 'Y' :-> Active; 'N' :-> In Active ",1,0,Y,COMPLETED
+2719,20,2025-10-06,inExtType,CC,"Determines what is the type of extract MS:-> Monthly Savings; 'CC' :-> Cohort creation ",1,0,Y,COMPLETED
+2720,20,2025-10-06,inAutoUpload,N,"Determines if to automatically upload to ECMX s3 bucket 'ecometricx-franklin-files' or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+2721,20,2025-10-06,inAutoBackups,N,"Determines if to automatically upload a backup to mongo instance or not:-> Enabled; 'CC' :-> Disabled ",1,0,Y,COMPLETED
+2722,20,2025-10-06,inRateDetails,Y,"Determines if to Generate file for rate code details or not",1,0,Y,COMPLETED
+2723,20,2025-10-06,inRewardsExtract,Y,"Determines if to generate a file for rewards extract",1,0,Y,COMPLETED

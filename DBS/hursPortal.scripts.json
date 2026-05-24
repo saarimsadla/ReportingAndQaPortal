@@ -1,0 +1,90 @@
+[{
+  "_id": 1,
+  "item": "pcpiReport",
+  "description": "The Pcpi report button in dashboard",
+  "active": "Y"
+},
+{
+  "_id": 2,
+  "item": "pcpiMasterTab",
+  "description": "The Pcpi report master data tab",
+  "active": "Y"
+},
+{
+  "_id": 3,
+  "item": "pcpiSummaryTab",
+  "description": "The Pcpi report summary data tab",
+  "active": "Y"
+},
+{
+  "_id": 4,
+  "item": "resetPass",
+  "description": "The Rights to be able to change user passwords on the dashborad",
+  "active": "Y"
+},
+{
+  "_id": 5,
+  "item": "logout",
+  "description": "The rights to logout",
+  "active": "Y"
+},
+{
+  "_id": 6,
+  "item": "participationReport",
+  "description": "The Rights to the Participation report (DOM)",
+  "active": "Y"
+},
+{
+  "_id": 7,
+  "item": "bdrReport",
+  "description": "The Pcpi report button in dashboard",
+  "active": "Y"
+},
+{
+  "_id": 8,
+  "item": "bdrMasterTab",
+  "description": "The Pcpi report master data tab",
+  "active": "Y"
+},
+{
+  "_id": 9,
+  "item": "bdrSummaryTab",
+  "description": "The Pcpi report summary data tab",
+  "active": "Y"
+},
+{
+  "_id": 10,
+  "item": "dcsProcessReport",
+  "description": "The DCS Processing overview report",
+  "active": "Y"
+},
+{
+  "_id": 11,
+  "item": "qaSystem",
+  "description": "The QA System Tab in Main Menue",
+  "active": "Y"
+},
+{
+  "_id": 12,
+  "item": "samplingSystem",
+  "description": "The Hers Sampling System Tab in Main Menue",
+  "active": "Y"
+},
+{
+  "_id": 13,
+  "item": "genSampleNPassQa",
+  "description": "Generate Sample and Pass and Fail QA button in Hers Sampling System",
+  "active": "Y"
+},
+{
+  "_id": 14,
+  "item": "downAllSS",
+  "description": "Download All Reports button in Hers Sampling System",
+  "active": "Y"
+},
+{
+  "_id": 15,
+  "item": "showThePms",
+  "description": "The show pms selection in sampling system",
+  "active": "Y"
+}]

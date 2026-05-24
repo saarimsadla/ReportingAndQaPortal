@@ -1,0 +1,96 @@
+[{
+  "_id": 1,
+  "username": "admin",
+  "password": "admin",
+  "name": "Administrator",
+  "defWhitLabel": 46,
+  "active": "Y"
+},
+{
+  "_id": 2,
+  "username": "sasadla",
+  "password": "sasadla",
+  "name": "Saarim Sadla",
+  "defWhitLabel": 46,
+  "active": "Y"
+},
+{
+  "_id": 3,
+  "username": "admin1",
+  "password": "admin1",
+  "name": "Admin1",
+  "defWhitLabel": 46,
+  "active": "Y"
+},
+{
+  "_id": 4,
+  "username": "pmo",
+  "password": "pmo",
+  "name": "PMO",
+  "defWhitLabel": 46,
+  "active": "Y"
+},
+{
+  "_id": 5,
+  "username": "dcadmin2",
+  "password": "dcadmin2",
+  "name": "dcAdmin",
+  "defWhitLabel": 46,
+  "active": "Y"
+},
+{
+  "_id": 6,
+  "username": "pm",
+  "password": "pm",
+  "name": "PM",
+  "defWhitLabel": 46,
+  "active": "Y"
+},
+{
+  "_id": 7,
+  "username": "qalead",
+  "password": "qalead",
+  "name": "QA Lead",
+  "defWhitLabel": 46,
+  "active": "Y"
+},
+{
+  "_id": 8,
+  "username": "pm1",
+  "password": "pm1",
+  "name": "PM 1",
+  "defWhitLabel": 46,
+  "active": "Y"
+},
+{
+  "_id": 9,
+  "username": "qa1",
+  "password": "qa1",
+  "name": "Qa 1",
+  "defWhitLabel": 46,
+  "active": "Y"
+},
+{
+  "_id": 10,
+  "username": "pm3",
+  "password": "pm3",
+  "name": "PM3",
+  "defWhitLabel": 38,
+  "active": "Y"
+},
+{
+  "_id": 11,
+  "username": "qa2",
+  "password": "qa2",
+  "name": "QA 2",
+  "defWhitLabel": 46,
+  "active": "Y"
+},
+{
+  "_id": 12,
+  "username": "a7F9xP2qL8vZ3mN0rT6wY1bC5eKdUjXh",
+  "password": "Z4rV8nW1sQpLmT7cXy9aEbKjMfDoHg2C",
+  "name": "Temp access user",
+  "defWhitLabel": 46,
+  "active": "Y"
+}]

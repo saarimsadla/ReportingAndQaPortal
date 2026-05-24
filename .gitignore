@@ -1,0 +1,17 @@
+# Ignore large database dumps but track the folders
+DBS/msql_dat/*
+!DBS/msql_dat/.gitkeep
+DBS/mgDat/*
+!DBS/mgDat/.gitkeep
+DBS/data/
+
+# Vendor folders
+PORTAL/vendor/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
