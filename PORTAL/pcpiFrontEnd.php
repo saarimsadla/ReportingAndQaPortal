@@ -130,9 +130,9 @@ if ($osName === "Windows") {
 					escapeshellarg("./pythonScripts/mongodb_query.py"),
 					escapeshellarg($database_name),
 					escapeshellarg($collection_name),
-					'"'.str_replace('"', '""', $initial_query_json).'"', // escape inner quotes,
+					escapeshellarg($initial_query_json),
 					escapeshellarg("q"),
-					'"'.$ag_json.'"'
+					escapeshellarg($ag_json)
 				);
 
 				$initial_output = shell_exec("$cmd 2>&1");
@@ -228,7 +228,7 @@ if ($osName === "Windows") {
 				//print_r($query_json);
 				//print(" ");
 				// Fetch data from MongoDB based on query
-				$initial_query_json = json_encode($query_json, JSON_UNESCAPED_SLASHES);
+				$initial_query_json = $query_json;
 				$ag_json = json_encode([]); // same as "[]"
 
 				$cmd = sprintf(
@@ -236,9 +236,9 @@ if ($osName === "Windows") {
 					escapeshellarg("./pythonScripts/mongodb_query.py"),
 					escapeshellarg($database_name),
 					escapeshellarg($collection_name),
-					$initial_query_json, // escape inner quotes,
+					escapeshellarg($initial_query_json),
 					escapeshellarg("q"),
-					'"'.$ag_json.'"'
+					escapeshellarg($ag_json)
 				);
 
 				$initial_output = shell_exec("$cmd 2>&1");
@@ -642,7 +642,7 @@ if ($osName === "Windows") {
 			<div class="container-fluid" style="padding-top:0.5%;padding-left:0.5%;">
 				<div class="row">
 					<div class="col-12 text-right mt-2">
-						<a href="https://franklinenergy.sharepoint.com/:x:/r/sites/planet/_layouts/15/doc2.aspx?action=default&file=Post_Comparables_Post_Imaging_system_mapping_v3.xlsx&mobileredirect=true&sourcedoc=%7BEFDD84B0-D43D-4417-8707-81A369FCC491%7D" target="_blank" class="btn btn-success btn-sm">Report Mapping</a>
+						<a href="./examplePdf/samplePdfDataFile.pdf" target="_blank" class="btn btn-success btn-sm">Report Mapping</a>
 					</div>
 				</div>
 				<form method="post" id="secondForm">
@@ -846,3 +846,5 @@ if ($osName === "Windows") {
 		<?php include './configs/bottomScripts.php';  ?>
 	</body>
 </html>
+
+

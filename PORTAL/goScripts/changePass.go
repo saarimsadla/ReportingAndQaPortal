@@ -31,7 +31,7 @@ func updatePassword(collection *mongo.Collection, ctx context.Context, username,
 }
 
 const ( 
-	mongoURI = "mongodb://sasadla:sasadla123*@host.docker.internal:27019/?authSource=admin"  
+	mongoURI = "mongodb://sasadla:sasadla123*@mongo_db:27019/?authSource=admin"  
 	dbName = "hursPortal"
 	collectionName = "actor"
 	//batchSize = 1999 // Adjust batch size based on your CSV file and system resources 

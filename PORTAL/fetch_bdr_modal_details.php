@@ -88,9 +88,9 @@ if ($fld == "sfmcBouncedCounts"){
 		escapeshellarg("./pythonScripts/mongodb_query.py"),
 		escapeshellarg($database_name),
 		escapeshellarg($collection_name),
-		'"'.str_replace('"', '""', $initial_query_json).'"', // escape inner quotes,
+		escapeshellarg($initial_query_json), // escape inner quotes,
 		escapeshellarg("a"),
-		'"'.str_replace('"', '""', $ag_json).'"'
+		escapeshellarg($ag_json)
 	);
 
 	$initial_output = shell_exec("$cmd 2>&1");
@@ -217,9 +217,9 @@ if ($fld == "PI_exclusionsCount"){
 		escapeshellarg("./pythonScripts/mongodb_query.py"),
 		escapeshellarg($database_name),
 		escapeshellarg($collection_name),
-		'"'.str_replace('"', '""', $initial_query_json).'"', // escape inner quotes,
+		escapeshellarg($initial_query_json), // escape inner quotes,
 		escapeshellarg("ag"),
-		'"'.str_replace('"', '""', $ag_json).'"'
+		escapeshellarg($ag_json)
 	);
 
 	$initial_output = shell_exec("$cmd 2>&1");
@@ -336,9 +336,9 @@ if ($fld == "DC_exclusionCounts_hers"){
 		escapeshellarg("./pythonScripts/mongodb_query.py"),
 		escapeshellarg($database_name),
 		escapeshellarg($collection_name),
-		'"'.str_replace('"', '""', $initial_query_json).'"', // escape inner quotes,
+		escapeshellarg($initial_query_json), // escape inner quotes,
 		escapeshellarg("ag"),
-		'"'.str_replace('"', '""', $ag_json).'"'
+		escapeshellarg($ag_json)
 	);
 
 	$initial_output = shell_exec("$cmd 2>&1");
@@ -459,9 +459,9 @@ if ($fld == "PI_exclusionCounts_hers"){
 		escapeshellarg("./pythonScripts/mongodb_query.py"),
 		escapeshellarg($database_name),
 		escapeshellarg($collection_name),
-		'"'.str_replace('"', '""', $initial_query_json).'"', // escape inner quotes,
+		escapeshellarg($initial_query_json), // escape inner quotes,
 		escapeshellarg("ag"),
-		'"'.str_replace('"', '""', $ag_json).'"'
+		escapeshellarg($ag_json)
 	);
 
 	$initial_output = shell_exec("$cmd 2>&1");
@@ -578,9 +578,9 @@ if ($fld == "PC_exclusionCounts_hers"){
 		escapeshellarg("./pythonScripts/mongodb_query.py"),
 		escapeshellarg($database_name),
 		escapeshellarg($collection_name),
-		'"'.str_replace('"', '""', $initial_query_json).'"', // escape inner quotes,
+		escapeshellarg($initial_query_json), // escape inner quotes,
 		escapeshellarg("ag"),
-		'"'.str_replace('"', '""', $ag_json).'"'
+		escapeshellarg($ag_json)
 	);
 
 	$initial_output = shell_exec("$cmd 2>&1");
@@ -689,3 +689,4 @@ function exportTableToCSV(filename, tableId) {
     downloadLink.click();
 }
 </script>
+

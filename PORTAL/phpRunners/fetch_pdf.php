@@ -23,3 +23,4 @@ if ($pdfData === false) {
 header('Content-Type: application/pdf');
 echo $pdfData;
 ?>
+

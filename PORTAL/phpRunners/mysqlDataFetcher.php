@@ -32,7 +32,7 @@ if ($qry !== null) {
 $initial_query_json = json_encode($qry);
 
 
-$python_command = 'python3.9 /var/www/html/hursPortal/pythonScripts/mysql_query.py '.$wlId.' '.escapeshellarg($qry);
+$python_command = 'python3.9 /var/www/html/pythonScripts/mysql_query.py '.$wlId.' '.escapeshellarg($qry);
 //print($python_command);
 $ini_out = shell_exec($python_command);
 $initial_data = json_decode($ini_out, true);
@@ -102,3 +102,4 @@ print_r($data);
 //echo json_encode(["error" => "Invalid request method"]);
 //exit();
 ?>
+

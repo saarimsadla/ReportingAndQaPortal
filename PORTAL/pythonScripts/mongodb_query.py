@@ -13,7 +13,7 @@ if os.path.exists(log_file):
 logging.basicConfig(filename=log_file, level=logging.INFO, 
                     format='%(lineno)d:%(asctime)s:%(levelname)s:%(message)s')
 '''
-# python3.9 /var/www/html/hursPortal/pythonScripts/mongodb_query.py salesForce journey_details.bounce_details '{"wlId":46, "eventId":35, "transactionSr":2}' 'a' '[<your_aggregation_pipeline_here>]'
+# python3.9 /var/www/html/pythonScripts/mongodb_query.py salesForce journey_details.bounce_details '{"wlId":46, "eventId":35, "transactionSr":2}' 'a' '[<your_aggregation_pipeline_here>]'
 
 # Function to convert ObjectId to string
 def convert_objectid(result):
@@ -28,8 +28,8 @@ def convert_objectid(result):
 def query_mongodb(database_name, journey_collection_name, bounce_collection_name, query, typ, ag):
     try:
         # MongoDB connection
-        #mongoDb = "mongodb://sasadla:sasadla123*@host.docker.internal:27019/?authSource=admin&authMechanism=DEFAULT"
-        mongoDb = "mongodb://sasadla:sasadla123*@host.docker.internal:27019/?authSource=admin&authMechanism=DEFAULT"
+        #mongoDb = "mongodb://sasadla:sasadla123*@mongo_db:27019/?authSource=admin&authMechanism=DEFAULT"
+        mongoDb = "mongodb://sasadla:sasadla123*@mongo_db:27019/?authSource=admin&authMechanism=DEFAULT"
         client = pymongo.MongoClient(mongoDb)
         db = client[database_name]
         if typ == "q":

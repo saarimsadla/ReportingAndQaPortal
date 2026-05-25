@@ -69,7 +69,7 @@ if ($osName === "Windows") {
 					escapeshellarg("./pythonScripts/mongodb_query.py"),
 					escapeshellarg($database_name),
 					escapeshellarg($collection_name),
-					'"'.str_replace('"', '""', $initial_query_json).'"', // escape inner quotes,
+					escapeshellarg($initial_query_json), // escape inner quotes,
 					escapeshellarg("q"),
 					'"'.$ag_json.'"'
 				);
@@ -145,7 +145,7 @@ if ($osName === "Windows") {
 					$query_json = '{"cohortName": {"$not": {"$regex": ".*\\\\(NO LONGER ACTIVE\\\\).*"}} , "isValidFlag" : "Y"}';
 				}
 			 
-				$initial_query_json = json_encode($query_json, JSON_UNESCAPED_SLASHES);
+				$initial_query_json = $query_json;
 				$ag_json = json_encode([]); // same as "[]"
 
 				$cmd = sprintf(
@@ -153,9 +153,9 @@ if ($osName === "Windows") {
 					escapeshellarg("./pythonScripts/mongodb_query.py"),
 					escapeshellarg($database_name),
 					escapeshellarg($collection_name),
-					$initial_query_json, // escape inner quotes,
+					escapeshellarg($initial_query_json),
 					escapeshellarg("q"),
-					'"'.$ag_json.'"'
+					escapeshellarg($ag_json)
 				);
 
 				$initial_output = shell_exec("$cmd 2>&1");
@@ -518,3 +518,4 @@ if ($osName === "Windows") {
 		<?php include './configs/bottomScripts.php';  ?>
 	</body>
 </html>
+

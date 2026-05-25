@@ -31,8 +31,8 @@ import (
 )
 
 const ( 
-	dbUri = "mongodb://sasadla:sasadla123*@host.docker.internal:27019/"  
-	//dbUri = "mongodb://dataWriter:dataWriter@host.docker.internal:27019"
+	dbUri = "mongodb://sasadla:sasadla123*@mongo_db:27019/"  
+	//dbUri = "mongodb://dataWriter:dataWriter@mongo_db:27019"
 	dbName = "hursPortal"
 	//batchSize = 1999 // Adjust batch size based on your CSV file and system resources 
 	//timeToLive = 2764800 //2764800 seconds for 32 days time to live

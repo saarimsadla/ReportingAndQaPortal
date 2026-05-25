@@ -9,37 +9,37 @@ services:
       - "8080:80"
     volumes:
       - ./PORTAL:/var/www/html
-#    depends_on:
-#      - mysql_db
-#      - mongo_db
+    depends_on:
+      - mysql_db
+      - mongo_db
 
-#  mysql_db:
-#    build:
-#      context: ./DBS/mysql
-#      dockerfile: Dockerfile
-#    command: --local-infile=1 --port=3308
-#    environment:
-#      MYSQL_ROOT_PASSWORD: root
-#    ports:
-#      - "3308:3308"
-#    volumes:
-#      - ./DBS/init/mysql-init.sh:/docker-entrypoint-initdb.d/mysql-init.sh
-#      - ./DBS/init/mysql_restore.py:/docker-entrypoint-initdb.d/mysql_restore.py
-#      - ./DBS/msql_dat/db_dumps:/data/dumps
-#      - ./PORTAL/configs:/portal_configs
-#
-#  mongo_db:
-#    build:
-#      context: ./DBS/mongo
-#      dockerfile: Dockerfile
-#    environment:
-#      MONGO_INITDB_ROOT_USERNAME: sasadla
-#      MONGO_INITDB_ROOT_PASSWORD: "sasadla123*"
-#    command: ["--port", "27019"]
-#    ports:
-#      - "27019:27019"
-#    volumes:
-#      - ./DBS/init/mongo-init.sh:/docker-entrypoint-initdb.d/mongo-init.sh
-#      - ./DBS/init/mongo_restore.py:/docker-entrypoint-initdb.d/mongo_restore.py
-#      - ./DBS/mgDat:/data/dumps
-#      - ./PORTAL/configs:/portal_configs
+  mysql_db:
+    build:
+      context: ./DBS/mysql
+      dockerfile: Dockerfile
+    command: --local-infile=1 --port=3308
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - "3308:3308"
+    volumes:
+      - ./DBS/init/mysql-init.sh:/docker-entrypoint-initdb.d/mysql-init.sh
+      - ./DBS/init/mysql_restore.py:/docker-entrypoint-initdb.d/mysql_restore.py
+      - ./DBS/msql_dat/db_dumps:/data/dumps
+      - ./PORTAL/configs:/portal_configs
+
+  mongo_db:
+    build:
+      context: ./DBS/mongo
+      dockerfile: Dockerfile
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: sasadla
+      MONGO_INITDB_ROOT_PASSWORD: "sasadla123*"
+    command: ["--port", "27019"]
+    ports:
+      - "27019:27019"
+    volumes:
+      - ./DBS/init/mongo-init.sh:/docker-entrypoint-initdb.d/mongo-init.sh
+      - ./DBS/init/mongo_restore.py:/docker-entrypoint-initdb.d/mongo_restore.py
+      - ./DBS/mgDat:/data/dumps
+      - ./PORTAL/configs:/portal_configs

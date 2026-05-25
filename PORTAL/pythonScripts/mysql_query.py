@@ -6,26 +6,26 @@ import sys
 
 mysql_databases = [
     {
-        "host": "host.docker.internal",
+        "host": "mysql_db",
         "port": 3308,
-        "user": "sasadla",
-        "password": "sasadla123*",
+        "user": "root",
+        "password": "root",
         "database": "cust_xcl",
         "wlId" : [46]
     },
     {
-        "host": "host.docker.internal",
+        "host": "mysql_db",
         "port": 3308,
-        "user": "sasadla",
-        "password": "sasadla123*",
+        "user": "root",
+        "password": "root",
         "database": "cust_ent",
         "wlId" : [38]
     },
     {
-        "host": "host.docker.internal",
+        "host": "mysql_db",
         "port": 3308,
-        "user": "sasadla",
-        "password": "sasadla123*",
+        "user": "root",
+        "password": "root",
         "database": "cust_mlt",
         "wlId" : [47,52]
     }

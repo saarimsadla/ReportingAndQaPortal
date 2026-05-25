@@ -77,7 +77,7 @@ $whiteLabel = $defaultWhiteLabel;
 <!-- file Generate text -->
 <div class="text-right mt-2">
 <button type="submit" class="btn btn-primary" onclick="generateReqFile()">Generate Report</button>
-<button type="submit" class="btn btn-primary" onclick="downloadFile(\'/hursPortal/configs/dom_participation_d.txt\', \'dom_participation_d.txt\');">Download Report</button>
+<button type="submit" class="btn btn-primary" onclick="downloadFile(\'/configs/dom_participation_d.txt\', \'dom_participation_d.txt\');">Download Report</button>
 </div>
 </div>';
         }
@@ -103,7 +103,7 @@ $whiteLabel = $defaultWhiteLabel;
  
     function generateReqFile() {
         showLoader();
-        const phpScriptUrl = '/hursPortal/configs/generate_csv.php';
+        const phpScriptUrl = '/configs/generate_csv.php';
  
         fetch(phpScriptUrl)
             .then(() => {
@@ -140,7 +140,7 @@ $whiteLabel = $defaultWhiteLabel;
             return response.blob();
         })
         .then(() => {
-            const phpScriptUrl = '/hursPortal/configs/remFle.php';
+            const phpScriptUrl = '/configs/remFle.php';
             return fetch(phpScriptUrl);
         })
         .then(() => {
@@ -155,3 +155,4 @@ $whiteLabel = $defaultWhiteLabel;
 </script>
 </body>
 </html>
+

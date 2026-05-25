@@ -50,7 +50,7 @@
 				//print("ini query: ");
 				//print_r($initial_query_json);
 				//print(" ");
-				$initial_command = "python3.9 /var/www/html/hursPortal/pythonScripts/mongodb_query.py $database_name $collection_name '$initial_query_json' 'q' '[]'";
+				$initial_command = "python3.9 /var/www/html/pythonScripts/mongodb_query.py $database_name $collection_name '$initial_query_json' 'q' '[]'";
 				$initial_output = shell_exec($initial_command);
 				//print_r($initial_command);
 				$initial_data = json_decode($initial_output, true);
@@ -105,7 +105,7 @@
 				//print_r($query_json);
 				//print(" ");
 				// Fetch data from MongoDB based on query
-				$command = "python3.9 /var/www/html/hursPortal/pythonScripts/mongodb_query.py $database_name $collection_name '$query_json' 'q' '[]'";
+				$command = "python3.9 /var/www/html/pythonScripts/mongodb_query.py $database_name $collection_name '$query_json' 'q' '[]'";
 				$output = shell_exec($command);
 				$data = json_decode($output, true);
 				if (!$data) {
@@ -453,3 +453,4 @@
 		<?php include './configs/bottomScripts.php';  ?>
 	</body>
 </html>
+

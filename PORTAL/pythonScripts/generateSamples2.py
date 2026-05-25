@@ -64,8 +64,8 @@ def get_mysql_connection(wlId):
 
 def getClientByWlId(wlid_prm):
     # MongoDB connection
-    #mongoDb = "mongodb://sasadla:sasadla123*@host.docker.internal:27019/?authSource=admin&authMechanism=DEFAULT"
-    mongoDb = "mongodb://sasadla:sasadla123*@host.docker.internal:27019/?authSource=admin&authMechanism=DEFAULT"
+    #mongoDb = "mongodb://sasadla:sasadla123*@mongo_db:27019/?authSource=admin&authMechanism=DEFAULT"
+    mongoDb = "mongodb://sasadla:sasadla123*@mongo_db:27019/?authSource=admin&authMechanism=DEFAULT"
     client = pymongo.MongoClient(mongoDb)
     db_hursPortal = client['hursPortal'] # QA_Samples
     ClientsCol = db_hursPortal['client_details']
@@ -85,7 +85,7 @@ def getClientByWlId(wlid_prm):
 
 def getRuntimeVals(repId, wlId):
     qry = f"select DATE_FORMAT(FROM_UNIXTIME(runtime), '%Y%m%d') runtime from hurs_runned_reports where id = {repId} limit 1;"
-    python_command = ["python3.9", "/var/www/html/hursPortal/pythonScripts/mysql_query.py", str(wlId), qry]
+    python_command = ["python3.9", "/var/www/html/pythonScripts/mysql_query.py", str(wlId), qry]
     
     try:
         ini_out = subprocess.check_output(python_command, stderr=subprocess.STDOUT)
@@ -157,8 +157,8 @@ def getCustDataMysql(Custid, WLId):
                 
                 # File name
                 columns = "1,2,3,4,5,6,7"
-                filename = f"/var/www/html/hursPortal/phpRunners/customer_data_{Custid}.csv"
-                decfilename = f"/var/www/html/hursPortal/phpRunners/Dec_customer_data_{Custid}.csv"
+                filename = f"/var/www/html/phpRunners/customer_data_{Custid}.csv"
+                decfilename = f"/var/www/html/phpRunners/Dec_customer_data_{Custid}.csv"
 
                 # Writing to CSV
                 with open(filename, mode='w', newline='') as file:
@@ -166,7 +166,7 @@ def getCustDataMysql(Custid, WLId):
                     writer.writeheader()
                     writer.writerows(data)
 
-                commandDec = ["php", "-f", "csv_decrypt_new.php", filename, decfilename, columns] #/var/www/html/hursPortal/phpRunners/
+                commandDec = ["php", "-f", "csv_decrypt_new.php", filename, decfilename, columns] #/var/www/html/phpRunners/
                 #print(commandDec)
                 result = subprocess.run(commandDec, capture_output=True, text=True)
                 #print(result)
@@ -644,7 +644,7 @@ def main():
 
 
     # MongoDB connection
-    mongoDb = "mongodb://sasadla:sasadla123*@host.docker.internal:27019/?authSource=admin&authMechanism=DEFAULT"
+    mongoDb = "mongodb://sasadla:sasadla123*@mongo_db:27019/?authSource=admin&authMechanism=DEFAULT"
     client = pymongo.MongoClient(mongoDb)
     db_hers = client['hers'] # imaging
     db_hursPortal = client['hursPortal'] # QA_Samples

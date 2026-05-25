@@ -272,9 +272,9 @@ $wlFxParam = "";
 						escapeshellarg("./pythonScripts/mongodb_query.py"),
 						escapeshellarg($database_name),
 						escapeshellarg($collection_name),
-						'"'.str_replace('"', '""', $initial_query_json).'"', // escape inner quotes,
+						escapeshellarg($initial_query_json), // escape inner quotes,
 						escapeshellarg("ag"),
-						'"'.str_replace('"', '""', $ag_json).'"'
+						escapeshellarg($ag_json)
 					);
 
 					$initial_output = shell_exec("$cmd 2>&1");
@@ -384,9 +384,9 @@ $wlFxParam = "";
 							escapeshellarg("./pythonScripts/mongodb_query.py"),
 							escapeshellarg($database_name),
 							escapeshellarg($collection_name),
-							'"'.str_replace('"', '""', $initial_query_json).'"', // escape inner quotes,
+							escapeshellarg($initial_query_json), // escape inner quotes,
 							escapeshellarg("ag"),
-							'"'.str_replace('"', '""', $ag_json).'"'
+							escapeshellarg($ag_json)
 						);
 
 						$initial_output = shell_exec("$cmd 2>&1");
@@ -497,9 +497,9 @@ $wlFxParam = "";
 							escapeshellarg("./pythonScripts/mongodb_query.py"),
 							escapeshellarg($database_name),
 							escapeshellarg($collection_name),
-							'"'.str_replace('"', '""', $initial_query_json).'"', // escape inner quotes,
+							escapeshellarg($initial_query_json), // escape inner quotes,
 							escapeshellarg("ag"),
-							'"'.str_replace('"', '""', $ag_json).'"'
+							escapeshellarg($ag_json)
 						);
 
 						$initial_output = shell_exec("$cmd 2>&1");
@@ -624,9 +624,9 @@ $wlFxParam = "";
 								escapeshellarg("./pythonScripts/mongodb_query.py"),
 								escapeshellarg($database_name),
 								escapeshellarg($collection_name),
-								'"'.str_replace('"', '""', $initial_query_json).'"', // escape inner quotes,
+								escapeshellarg($initial_query_json), // escape inner quotes,
 								escapeshellarg("ag"),
-								'"'.str_replace('"', '""', $ag_json).'"'
+								escapeshellarg($ag_json)
 							);
 
 							$initial_out = shell_exec("$cmd 2>&1");
@@ -958,3 +958,4 @@ else {
 }
 
 ?>
+

@@ -43,7 +43,7 @@ if ($qry !== null) {
 $initial_query_json = json_encode($qry);
 
 
-$initial_command = "python3.9 /var/www/html/hursPortal/pythonScripts/mongodb_query_V2.py '$envName' '$database_name' '$collection_name' '$cmdToRun' '$qry'";
+$initial_command = "python3.9 /var/www/html/pythonScripts/mongodb_query_V2.py '$envName' '$database_name' '$collection_name' '$cmdToRun' '$qry'";
 $initial_output = shell_exec($initial_command);
 //print_r($initial_command);
 $initial_data = json_decode($initial_output, true);
@@ -112,3 +112,4 @@ print_r($data);
 //echo json_encode(["error" => "Invalid request method"]);
 //exit();
 ?>
+

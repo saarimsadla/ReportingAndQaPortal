@@ -22,3 +22,4 @@ elseif (strtoupper($osName) === "DARWIN"){
 $result = shell_exec('sudo rm -r dom_participation_d.txt dom_participation.txt');
 
 ?>
+

@@ -12,7 +12,7 @@ import os
 import pymongo
 import json
 
-DB_URI = "mongodb://sasadla:sasadla123*@host.docker.internal:27019/?authSource=admin"
+DB_URI = "mongodb://sasadla:sasadla123*@mongo_db:27019/?authSource=admin"
 DB_NAME = "hursPortal"
 
 def connect_to_mongo():

@@ -8,12 +8,12 @@ from bson import ObjectId
 from datetime import datetime, timezone
 import calendar
 
-mongoDb = "mongodb://sasadla:sasadla123*@host.docker.internal:27019/?authSource=admin&authMechanism=DEFAULT"
+mongoDb = "mongodb://sasadla:sasadla123*@mongo_db:27019/?authSource=admin&authMechanism=DEFAULT"
 
 def getClientByWlId(wlid_prm):
     global mongoDb
     # MongoDB connection
-    #mongoDb = "mongodb://sasadla:sasadla123*@host.docker.internal:27019/?authSource=admin&authMechanism=DEFAULT"
+    #mongoDb = "mongodb://sasadla:sasadla123*@mongo_db:27019/?authSource=admin&authMechanism=DEFAULT"
     client = pymongo.MongoClient(mongoDb)
     db_hursPortal = client['hursPortal'] # QA_Samples
     ClientsCol = db_hursPortal['client_details']
@@ -33,7 +33,7 @@ def getClientByWlId(wlid_prm):
 
 def getRuntimeVals(repId, wlId):
     qry = f"select DATE_FORMAT(FROM_UNIXTIME(runtime), '%Y%m%d') runtime from hurs_runned_reports where id = {repId} limit 1;"
-    python_command = ["python3.9", "/var/www/html/hursPortal/pythonScripts/mysql_query.py", str(wlId), qry]
+    python_command = ["python3.9", "/var/www/html/pythonScripts/mysql_query.py", str(wlId), qry]
     
     try:
         ini_out = subprocess.check_output(python_command, stderr=subprocess.STDOUT)

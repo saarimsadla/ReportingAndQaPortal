@@ -31,7 +31,9 @@ $frcht	 	= "";
 $repType	= "";
 $runType	= "";
 $prdType	= "";
-$reportIds	= Null;
+$frmRepId	= 0;
+$toRepId	= 0;
+$reportIds	= [];
 $usrType= '';
 
 $fromReportIDs = [];
@@ -173,7 +175,7 @@ else{
 					function getRuntimeVals($repId, $wlId){
 						$qry = 'select DATE_FORMAT(FROM_UNIXTIME(runtime), \'%Y%m%d\') runtime from hurs_runned_reports where id = '.$repId.' limit 1;';
 									
-						$python_command = 'python3.9 /var/www/html/hursPortal/pythonScripts/mysql_query.py '.$wlId.' '.escapeshellarg($qry);
+						$python_command = 'python3.9 /var/www/html/pythonScripts/mysql_query.py '.$wlId.' '.escapeshellarg($qry);
 						//print($python_command);
 						$ini_out = shell_exec($python_command);
 						$sndDtls = json_decode($ini_out, true);
@@ -324,9 +326,9 @@ else{
 							escapeshellarg("./pythonScripts/mongodb_query.py"),
 							escapeshellarg($database_name),
 							escapeshellarg($collection_name),
-							'"'.str_replace('"', '""', $initial_query_json).'"', // escape inner quotes,
+							escapeshellarg($initial_query_json), // escape inner quotes,
 							escapeshellarg("ag"),
-							'"'.str_replace('"', '""', $ag_json).'"'
+							escapeshellarg($ag_json)
 						);
 
 						$initial_output = shell_exec("$cmd 2>&1");
@@ -342,9 +344,7 @@ else{
 						
 						//print_r($id_repId);
 						if (!$id_repId) {
-							print_r($id_repId);
-							//die("Error: Unable to fetch data report id data from MongoDB.");
-							print_r("Error: Unable to fetch data report id data from MongoDB.");
+							// No data found in MongoDB for the given filters
 						}
 						else{
 							rsort($id_repId);
@@ -376,7 +376,7 @@ else{
 						$sendOptions["Y"] = "Passed";
 						$sendOptions["N"] = "In QA Queue";
 						//print_r($ag);
-						/*$python_command = 'python3.9 /var/www/html/hursPortal/pythonScripts/mongodb_query.py ' . escapeshellarg($database_name) . ' ' . escapeshellarg($collection_name) . ' ' . escapeshellarg($initial_query_json) . ' "ag" ' . escapeshellarg($agt);
+						/*$python_command = 'python3.9 /var/www/html/pythonScripts/mongodb_query.py ' . escapeshellarg($database_name) . ' ' . escapeshellarg($collection_name) . ' ' . escapeshellarg($initial_query_json) . ' "ag" ' . escapeshellarg($agt);
 
 						$io_repT = shell_exec($python_command);
 						//print_r($python_command);
@@ -431,7 +431,7 @@ else{
 						//print("ini query: ");
 						//print_r($initial_query_json);
 						//print(" ");
-						$initial_command = "python3.9 /var/www/html/hursPortal/pythonScripts/mongodb_query.py $database_name $collection_name '$initial_query_json' 'q' '[]'";*/
+						$initial_command = "python3.9 /var/www/html/pythonScripts/mongodb_query.py $database_name $collection_name '$initial_query_json' 'q' '[]'";*/
 						$sndFltr = '';
 						$repIdFltr = '';
 						$custidFltr = '';
@@ -443,7 +443,9 @@ else{
 						$torep = NULL;
 						$ri = "";
 						
-						$top5ReportIds[] = [];
+						$top5ReportIds = [];
+						$minRepId = 0;
+						$maxRepId = 0;
 						// Step 1: Check if array is not empty
 						if (!empty($id_repId)) {
 							// Step 2: Extract unique reportIds
@@ -455,13 +457,6 @@ else{
 
 							// Get top 5
 							$top5ReportIds = array_slice($uniqueReportIds, 0, 6);
-
-							// Output result
-							//print_r($top5ReportIds);
-							//print_r($top5ReportIds[0]);
-							//print_r($top5ReportIds[5]);
-						} else {
-							echo "Array is empty.";
 						}
 						
 					
@@ -649,7 +644,7 @@ else{
 							escapeshellarg("./pythonScripts/mongodb_query.py"),
 							escapeshellarg($database_name),
 							escapeshellarg($collection_name),
-							'"'.str_replace('"', '""', $initial_query_json).'"', // escape inner quotes
+							escapeshellarg($initial_query_json), // escape inner quotes
 							escapeshellarg("q"),
 							'"'.$ag_json.'"'
 						);
@@ -669,8 +664,8 @@ else{
 						
 						//print_r($initial_data);
 						if (!$id_MainData) {
-							//print_r($id_MainData);
-							print_r("Error: Unable to fetch data from MongoDB.");
+							// No data available, suppress error
+							$id_MainData = [];
 						}
 						else{
 							/*usort($id_MainData, function($a, $b) {
@@ -1325,7 +1320,7 @@ else{
 						if (['generate-samples', 'QA-Pass', 'QA-MV'].includes(type)) {
 						  if (type === 'QA-Pass') {
 							if (!window.location.href.includes('sndT=N')) {
-							  window.location.href = "http://sandbox8.planetecosystems.com/hursPortal/sampling_system.php?sndT=N";
+							  window.location.href = "http://sandbox8.planetecosystems.com/sampling_system.php?sndT=N";
 							}
 						  } else {
 							location.reload();
@@ -1353,7 +1348,7 @@ else{
 							if (['generate-samples', 'QA-Pass', 'QA-MV'].includes(type)) {
 								if (type === 'QA-Pass') {
 									if (!window.location.href.includes('sndT=N')) {
-										window.location.href = "http://sandbox8.planetecosystems.com/hursPortal/sampling_system.php?sndT=N";
+										window.location.href = "http://sandbox8.planetecosystems.com/sampling_system.php?sndT=N";
 									}
 								} else {
 									location.reload();
@@ -1467,7 +1462,7 @@ else{
 							if (type === 'generate-samples' || type === 'QA-Pass' || type === 'QA-MV') {
 								if (type === 'QA-Pass'){
 									// Reload the page with the specified parameter
-									window.location.href = "http://sandbox8.planetecosystems.com/hursPortal/sampling_system.php?sndT=N";
+									window.location.href = "http://sandbox8.planetecosystems.com/sampling_system.php?sndT=N";
 								}
 								else{
 									location.reload();  // Refresh the page if needed
@@ -3082,3 +3077,4 @@ else {
 }
 
 ?>
+

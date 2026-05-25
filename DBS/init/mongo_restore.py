@@ -31,14 +31,14 @@ def load_collection(dbname, file_path):
     collection = filename.replace('_data.json', '')
     print(f"Importing collection: {collection} into {dbname}")
     
-    cmd1 = ["mongoimport", "--host", "localhost", "--port", "27019", "-u", MONGO_USER, "-p", MONGO_PASS, 
+    cmd1 = ["mongoimport", "--host", "localhost", "--port", "27017", "-u", MONGO_USER, "-p", MONGO_PASS, 
             "--authenticationDatabase", "admin", "--db", dbname, "--collection", collection, 
             "--type", "json", "--file", file_path, "--jsonArray",
             "--numInsertionWorkers", "4", "--batchSize", "24000"]
     
     res1 = subprocess.run(cmd1, capture_output=True, text=True)
     if res1.returncode != 0:
-        cmd2 = ["mongoimport", "--host", "localhost", "--port", "27019", "-u", MONGO_USER, "-p", MONGO_PASS, 
+        cmd2 = ["mongoimport", "--host", "localhost", "--port", "27017", "-u", MONGO_USER, "-p", MONGO_PASS, 
                 "--authenticationDatabase", "admin", "--db", dbname, "--collection", collection, 
                 "--type", "json", "--file", file_path,
                 "--numInsertionWorkers", "4", "--batchSize", "24000"]

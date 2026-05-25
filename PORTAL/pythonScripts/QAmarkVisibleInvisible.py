@@ -15,8 +15,8 @@ def main():
     rs = sys.argv[6]
     im_samples_query = None
 
-    #mongoDb = "mongodb://sasadla:sasadla123*@host.docker.internal:27019/?authSource=admin&authMechanism=DEFAULT"
-    mongoDb = "mongodb://sasadla:sasadla123*@host.docker.internal:27019/?authSource=admin&authMechanism=DEFAULT"
+    #mongoDb = "mongodb://sasadla:sasadla123*@mongo_db:27019/?authSource=admin&authMechanism=DEFAULT"
+    mongoDb = "mongodb://sasadla:sasadla123*@mongo_db:27019/?authSource=admin&authMechanism=DEFAULT"
     client = pymongo.MongoClient(mongoDb)
     db_hursPortal = client['hursPortal']  # QA_Samples
 
